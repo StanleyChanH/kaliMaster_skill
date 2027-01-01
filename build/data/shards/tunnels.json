@@ -24,7 +24,7 @@
     "binary": "chisel-common-binaries",
     "desc": "Prebuilt binaries for chisel This package contains a fast TCP/UDP tunnel, transported over HTTP, secured via SSH. Single executable including both client and server. Chisel is mainly useful for passing through firewalls, though it can also be used to provide a secure endpoint into your network.",
     "install": "chisel-common-binaries",
-    "size": "118.22 MB"
+    "size": "119.08 MB"
    }
   ],
   "attack_category": "Command and Control"
@@ -39,7 +39,7 @@
     "binary": "chisel",
     "desc": "Fast TCP/UDP tunnel over HTTP (program) This package contains a fast TCP/UDP tunnel, transported over HTTP, secured via SSH. Single executable including both client and server. Chisel is mainly useful for passing through firewalls, though it can also be used to provide a secure endpoint into your network.",
     "install": "chisel",
-    "size": "10.40 MB"
+    "size": "11.19 MB"
    }
   ],
   "attack_category": "Command and Control"
@@ -179,14 +179,14 @@
  "goshs": {
   "tool": "goshs",
   "title": "goshs",
-  "description": "SimpleHTTPServer written in Go This tool provides a SimpleHTTPServer written in Go, enhanced with features and security. This package contains a simple http server like the Python SimpleHTTPServer but enhanced with a lot of helpful features and security in mind. root@kali:~# goshs -h goshs v2.1.6 Usage: goshs [options] Web server options: -i, --ip IP or Interface to listen on (default: 0.0.0.0) -p, --port The port to listen on (default: 8000) -d, --dir The web root directory (default: current working path) -w, --webdav Also serve using webdav protocol (default: false) -wp, --webdav-port The po",
+  "description": "SimpleHTTPServer written in Go This tool provides a SimpleHTTPServer written in Go, enhanced with features and security. This package contains a simple http server like the Python SimpleHTTPServer but enhanced with a lot of helpful features and security in mind. root@kali:~# goshs -h goshs v2.1.8 Usage: goshs [options] Web server options: -i, --ip IP or Interface to listen on (default: 0.0.0.0) -p, --port The port to listen on (default: 8000) -d, --dir The web root directory (default: current working path) -nh, --no-http Do not start the HTTP(S) web server (default: false) -w, --webdav Also se",
   "usage": [],
   "packages": [
    {
     "binary": "goshs",
-    "desc": "SimpleHTTPServer written in Go This tool provides a SimpleHTTPServer written in Go, enhanced with features and security. This package contains a simple http server like the Python SimpleHTTPServer but enhanced with a lot of helpful features and security in mind. root@kali:~# goshs -h goshs v2.1.6 Usage: goshs [options] Web server options: -i, --ip IP or Interface to listen on (default: 0.0.0.0) -p, --port The port to listen on (default: 8000) -d, --dir The web root directory (default: current working path) -w, --webdav Also serve using webdav protocol (default: false) -wp, --webdav-port The po",
+    "desc": "SimpleHTTPServer written in Go This tool provides a SimpleHTTPServer written in Go, enhanced with features and security. This package contains a simple http server like the Python SimpleHTTPServer but enhanced with a lot of helpful features and security in mind. root@kali:~# goshs -h goshs v2.1.8 Usage: goshs [options] Web server options: -i, --ip IP or Interface to listen on (default: 0.0.0.0) -p, --port The port to listen on (default: 8000) -d, --dir The web root directory (default: current working path) -nh, --no-http Do not start the HTTP(S) web server (default: false) -w, --webdav Also se",
     "install": "goshs",
-    "size": "22.84 MB"
+    "size": "23.44 MB"
    }
   ],
   "attack_category": "Exfiltration"
@@ -216,7 +216,7 @@
     "binary": "ligolo-ng",
     "desc": "Advanced, yet simple, tunneling/pivoting tool that uses a TUN interface Ligolo-ng is a simple, lightweight and fast tool that allows pentesters to establish tunnels from a reverse TCP/TLS connection using a tun interface (without the need of SOCKS).",
     "install": "ligolo-ng",
-    "size": "26.49 MB"
+    "size": "26.71 MB"
    }
   ],
   "attack_category": "Command and Control"
@@ -231,7 +231,7 @@
     "binary": "ligolo-ng",
     "desc": "Advanced, yet simple, tunneling/pivoting tool that uses a TUN interface Ligolo-ng is a simple, lightweight and fast tool that allows pentesters to establish tunnels from a reverse TCP/TLS connection using a tun interface (without the need of SOCKS).",
     "install": "ligolo-ng",
-    "size": "26.49 MB"
+    "size": "26.71 MB"
    }
   ],
   "attack_category": "Command and Control"
@@ -261,7 +261,7 @@
     "binary": "ligolo-ng-common-binaries",
     "desc": "Prebuilt binaries for Advanced ligolo-ng Ligolo-ng is a simple, lightweight and fast tool that allows pentesters to establish tunnels from a reverse TCP/TLS connection using a tun interface (without the need of SOCKS).",
     "install": "ligolo-ng-common-binaries",
-    "size": "158.37 MB"
+    "size": "158.40 MB"
    }
   ],
   "attack_category": "Command and Control"
@@ -276,7 +276,7 @@
     "binary": "ligolo-ng",
     "desc": "Advanced, yet simple, tunneling/pivoting tool that uses a TUN interface Ligolo-ng is a simple, lightweight and fast tool that allows pentesters to establish tunnels from a reverse TCP/TLS connection using a tun interface (without the need of SOCKS).",
     "install": "ligolo-ng",
-    "size": "26.49 MB"
+    "size": "26.71 MB"
    }
   ],
   "attack_category": "Command and Control"
@@ -380,19 +380,19 @@
     "binary": "ncat",
     "desc": "NMAP netcat reimplementation ncat is a reimplementation of Netcat by the NMAP project, providing most of the features present in the original implementations, along with some new features such as IPv6 and SSL support. Port scanning support has been removed. Concatenate and redirect sockets",
     "install": "ncat",
-    "size": "807 KB"
+    "size": "821 KB"
    },
    {
     "binary": "ndiff",
     "desc": "The Network Mapper - result compare utility Ndiff is a tool to aid in the comparison of Nmap scans. It takes two Nmap XML output files and prints the differences between them them: hosts coming up and down, ports becoming open or closed, and things like that. It can produce output in human-readable text or machine-readable XML formats.",
     "install": "ndiff",
-    "size": "432 KB"
+    "size": "433 KB"
    },
    {
     "binary": "nmap",
     "desc": "The Network Mapper Nmap is a utility for network exploration or security auditing. It supports ping scanning (determine which hosts are up), many port scanning techniques, version detection (determine service protocols and application versions listening behind ports), and TCP/IP fingerprinting (remote host OS or device identification). Nmap also offers flexible target and port specification, decoy/stealth scanning, sunRPC scanning, and more. Most Unix and Windows platforms are supported in both GUI and commandline modes. Several popular handheld devices are also supported, including the Sharp ",
     "install": "nmap",
-    "size": "4.70 MB"
+    "size": "4.87 MB"
    },
    {
     "binary": "nmap-common",
@@ -404,7 +404,7 @@
     "binary": "zenmap",
     "desc": "The Network Mapper Front End Zenmap is an Nmap frontend. It is meant to be useful for advanced users and to make Nmap easy to use by beginners. It was originally derived from Umit, an Nmap GUI created as part of the Google Summer of Code. Graphical Nmap frontend and results viewer",
     "install": "zenmap",
-    "size": "1.76 MB"
+    "size": "1.83 MB"
    }
   ],
   "attack_category": "Command and Control"
@@ -419,7 +419,7 @@
     "binary": "netcat-traditional",
     "desc": "TCP/IP swiss army knife A simple Unix utility which reads and writes data across network connections using TCP or UDP protocol. It is designed to be a reliable “back-end” tool that can be used directly or easily driven by other programs and scripts. At the same time it is a feature-rich network debugging and exploration tool, since it can create almost any kind of connection you would need and has several interesting built-in capabilities. This is the “classic” netcat, written by Hobbit . It lacks many features found in netcat-openbsd.",
     "install": "netcat-traditional",
-    "size": "139 KB"
+    "size": "138 KB"
    }
   ],
   "attack_category": "Exfiltration"
@@ -598,7 +598,7 @@
     "binary": "sshuttle",
     "desc": "Transparent proxy server for VPN over SSH Sshuttle makes it possible to access remote networks using SSH. It creates a transparent proxy server, using iptables, that will forward all the traffic through an SSH tunnel to a remote copy of sshuttle. It does not require installation on the remote server, which just needs to have Python installed.",
     "install": "sshuttle",
-    "size": "861 KB"
+    "size": "848 KB"
    }
   ],
   "attack_category": "Command and Control"

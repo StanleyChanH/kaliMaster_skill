@@ -9,7 +9,7 @@
     "binary": "arsenal-ng",
     "desc": "Go-based command library equipped with 200+ cybersecurity cheat-sheets Inspired by arsenal, rewritten from scratch with a focus on simplicity, speed and developer experience. The classic launcher, evolved. Fast, Go-based command library equipped with 200+ cybersecurity cheat-sheets. Just install and start hacking.",
     "install": "arsenal-ng",
-    "size": "5.85 MB"
+    "size": "7.25 MB"
    }
   ],
   "attack_category": "Services and Other Tools"
@@ -24,7 +24,7 @@
     "binary": "cherrytree",
     "desc": "Hierarchical note taking application CherryTree is a hierarchical note taking application, featuring rich text, syntax highlighting, images handling, hyperlinks, import/export with support for multiple formats, support for multiple languages, and more. A hierarchical note taking application",
     "install": "cherrytree",
-    "size": "11.00 MB"
+    "size": "12.14 MB"
    }
   ],
   "attack_category": "Services and Other Tools"
@@ -98,7 +98,7 @@
     "binary": "dradis",
     "desc": "Collaboration tools for penetration testing Dradis is a tool to help you simplify reporting and collaboration. Dradis is an open-source project released in 2007 that has been refined for over a decade by security professionals around the world.",
     "install": "dradis",
-    "size": "238.07 MB"
+    "size": "245.72 MB"
    }
   ],
   "attack_category": "Services and Other Tools"
@@ -113,7 +113,7 @@
     "binary": "dradis",
     "desc": "Collaboration tools for penetration testing Dradis is a tool to help you simplify reporting and collaboration. Dradis is an open-source project released in 2007 that has been refined for over a decade by security professionals around the world.",
     "install": "dradis",
-    "size": "238.07 MB"
+    "size": "245.72 MB"
    }
   ],
   "attack_category": "Services and Other Tools"
