@@ -2,14 +2,14 @@
  "azurehound": {
   "tool": "azurehound",
   "title": "azurehound",
-  "description": "BloodHound data collector for Microsoft Azure (program) This package contains the BloodHound data collector for Microsoft Azure. root@kali:~# azurehound -h The official tool for collecting Azure data for BloodHound and BloodHound Enterprise Usage: azurehound [command] Available Commands: completion Generate the autocompletion script for the specified shell configure Configure AzureHound help Help about any command list Lists Azure Objects start Start Azure data collection service for BloodHound Enterprise Flags: -c, --config string AzureHound configuration file (default: /root/.config/azurehou",
+  "description": "BloodHound data collector for Microsoft Azure (program) This package contains the BloodHound data collector for Microsoft Azure. root@kali:~# AzureHound -h The official tool for collecting Azure data for BloodHound and BloodHound Enterprise Usage: azurehound [command] Available Commands: completion Generate the autocompletion script for the specified shell configure Configure AzureHound help Help about any command list Lists Azure Objects start Start Azure data collection service for BloodHound Enterprise Flags: -c, --config string AzureHound configuration file (default: /root/.config/azurehou",
   "usage": [],
   "packages": [
    {
     "binary": "azurehound",
-    "desc": "BloodHound data collector for Microsoft Azure (program) This package contains the BloodHound data collector for Microsoft Azure. root@kali:~# azurehound -h The official tool for collecting Azure data for BloodHound and BloodHound Enterprise Usage: azurehound [command] Available Commands: completion Generate the autocompletion script for the specified shell configure Configure AzureHound help Help about any command list Lists Azure Objects start Start Azure data collection service for BloodHound Enterprise Flags: -c, --config string AzureHound configuration file (default: /root/.config/azurehou",
+    "desc": "BloodHound data collector for Microsoft Azure (program) This package contains the BloodHound data collector for Microsoft Azure. root@kali:~# AzureHound -h The official tool for collecting Azure data for BloodHound and BloodHound Enterprise Usage: azurehound [command] Available Commands: completion Generate the autocompletion script for the specified shell configure Configure AzureHound help Help about any command list Lists Azure Objects start Start Azure data collection service for BloodHound Enterprise Flags: -c, --config string AzureHound configuration file (default: /root/.config/azurehou",
     "install": "azurehound",
-    "size": "13.07 MB"
+    "size": "13.76 MB"
    }
   ],
   "attack_category": "Discovery"
@@ -54,7 +54,7 @@
     "binary": "bloodhound",
     "desc": "Six Degrees of Domain Admin, BloodHound CE This package contains BloodHound Community Edition, a single page Javascript web application. BloodHound uses graph theory to reveal the hidden and often unintended relationships within an Active Directory environment. Attackers can use BloodHound to easily identify highly complex attack paths that would otherwise be impossible to quickly identify. Defenders can use BloodHound to identify and eliminate those same attack paths. Both blue and red teams can use BloodHound to easily gain a deeper understanding of privilege relationships in an Active Direc",
     "install": "bloodhound",
-    "size": "297.32 MB"
+    "size": "86.19 MB"
    }
   ],
   "attack_category": "Discovery"
@@ -69,7 +69,7 @@
     "binary": "bloodyad",
     "desc": "Active Directory privilege escalation framework bloodyAD can perform specific LDAP calls to a domain controller in order to perform AD privesc. It supports authentication using cleartext passwords, pass-the-hash, pass-the-ticket or certificates and binds to LDAP services of a domain controller to perform AD privesc. Exchange of sensitive information without LDAPS is supported. It is also designed to be used transparently with a SOCKS proxy.",
     "install": "bloodyad",
-    "size": "54.80 MB"
+    "size": "56.85 MB"
    }
   ],
   "attack_category": "Privilege Escalation"
@@ -99,7 +99,7 @@
     "binary": "evil-winrm-py",
     "desc": "Execute commands on remote Windows machines using WinRM Python-based tool for executing commands on remote Windows machines using the WinRM (Windows Remote Management) protocol. It provides an interactive shell with enhanced features like file upload/download, command history, and colorized output. It supports various authentication methods including NTLM, Pass-the-Hash, Certificate, and Kerberos. root@kali:~# evil-winrm-py -h _ _ _ _____ _(_| |_____ __ _(_)_ _ _ _ _ __ ___ _ __ _ _ / -_\\ V | | |___\\ V V | | ' \\| '_| ' |___| '_ | || | \\___|\\_/|_|_| \\_/\\_/|_|_||_|_| |_|_|_| | .__/\\_, | |_| |__/",
     "install": "evil-winrm-py",
-    "size": "133 KB"
+    "size": "156 KB"
    }
   ],
   "attack_category": "Lateral Movement"
@@ -114,7 +114,7 @@
     "binary": "evil-winrm",
     "desc": "Ultimate WinRM shell for hacking/pentesting This package contains the ultimate WinRM shell for hacking/pentesting. WinRM (Windows Remote Management) is the Microsoft implementation of WS-Management Protocol. A standard SOAP based protocol that allows hardware and operating systems from different vendors to interoperate. Microsoft included it in their Operating Systems in order to make life easier to system administrators.",
     "install": "evil-winrm",
-    "size": "176 KB"
+    "size": "177 KB"
    }
   ],
   "attack_category": "Command and Control"
@@ -227,14 +227,14 @@
  "ldeep": {
   "tool": "ldeep",
   "title": "ldeep",
-  "description": "In-depth ldap enumeration utility ldeep is an in-depth ldap enumeration utility that can either run against an Active Directory LDAP server or locally on saved files. root@kali:~# ldeep -h usage: ldeep - 2.0.3 [-h] [-o OUTFILE] [--security_desc] {ldap,cache,protections} ... options: -h, --help show this help message and exit -o, --outfile OUTFILE Store the results in a file --security_desc Enable the retrieval of security descriptors in ldeep results Mode: Available modes {ldap,cache,protections} Backend engine to retrieve data Updated on: 2026-Jun-17",
+  "description": "In-depth ldap enumeration utility ldeep is an in-depth ldap enumeration utility that can either run against an Active Directory LDAP server or locally on saved files. root@kali:~# ldeep -h usage: ldeep - 2.0.4 [-h] [-o OUTFILE] [--security_desc] {ldap,cache,protections} ... options: -h, --help show this help message and exit -o, --outfile OUTFILE Store the results in a file --security_desc Enable the retrieval of security descriptors in ldeep results Mode: Available modes {ldap,cache,protections} Backend engine to retrieve data Updated on: 2026-Dec-01",
   "usage": [],
   "packages": [
    {
     "binary": "ldeep",
-    "desc": "In-depth ldap enumeration utility ldeep is an in-depth ldap enumeration utility that can either run against an Active Directory LDAP server or locally on saved files. root@kali:~# ldeep -h usage: ldeep - 2.0.3 [-h] [-o OUTFILE] [--security_desc] {ldap,cache,protections} ... options: -h, --help show this help message and exit -o, --outfile OUTFILE Store the results in a file --security_desc Enable the retrieval of security descriptors in ldeep results Mode: Available modes {ldap,cache,protections} Backend engine to retrieve data Updated on: 2026-Jun-17",
+    "desc": "In-depth ldap enumeration utility ldeep is an in-depth ldap enumeration utility that can either run against an Active Directory LDAP server or locally on saved files. root@kali:~# ldeep -h usage: ldeep - 2.0.4 [-h] [-o OUTFILE] [--security_desc] {ldap,cache,protections} ... options: -h, --help show this help message and exit -o, --outfile OUTFILE Store the results in a file --security_desc Enable the retrieval of security descriptors in ldeep results Mode: Available modes {ldap,cache,protections} Backend engine to retrieve data Updated on: 2026-Dec-01",
     "install": "ldeep",
-    "size": "254 KB"
+    "size": "230 KB"
    }
   ],
   "attack_category": "Discovery"
@@ -304,7 +304,7 @@
     "binary": "powershell-empire",
     "desc": "PowerShell and Python post-exploitation agent This package contains a post-exploitation framework that includes a pure-PowerShell2.0 Windows agent, and a pure Python Linux/OS X agent. It is the merge of the previous PowerShell Empire and Python EmPyre projects. The framework offers cryptologically-secure communications and a flexible architecture. On the PowerShell side, Empire implements the ability to run PowerShell agents without needing powershell.exe, rapidly deployable post-exploitation modules ranging from key loggers to Mimikatz, and adaptable communications to evade network detection,",
     "install": "powershell-empire",
-    "size": "50.34 MB"
+    "size": "48.46 MB"
    }
   ],
   "attack_category": "Command and Control"
@@ -344,7 +344,7 @@
     "binary": "powershell",
     "desc": "PowerShell is an automation and configuration management platform. It consists of a cross-platform command-line shell and associated scripting language. PowerShell command-line shell and .NET REPL",
     "install": "powershell",
-    "size": "178.27 MB"
+    "size": "169.90 MB"
    }
   ],
   "attack_category": "Services and Other Tools"
@@ -359,7 +359,7 @@
     "binary": "rdesktop",
     "desc": "RDP client for Windows NT/2000 Terminal Server and Windows Servers rdesktop is an open source client for Windows NT/2000 Terminal Server and Windows Server 2003/2008. Capable of natively speaking its Remote Desktop Protocol (RDP) in order to present the user’s Windows desktop. Unlike Citrix ICA, no server extensions are required. Rdesktop is in need of a new upstream maintainter. Please see the home page for more details.",
     "install": "rdesktop",
-    "size": "692 KB"
+    "size": "916 KB"
    }
   ],
   "attack_category": "Lateral Movement"
@@ -367,7 +367,7 @@
  "responder": {
   "tool": "responder",
   "title": "responder",
-  "description": "LLMNR/NBT-NS/mDNS Poisoner This package contains Responder/MultiRelay, an LLMNR, NBT-NS and MDNS poisoner. It will answer to specific NBT-NS (NetBIOS Name Service) queries based on their name suffix (see: http://support.microsoft.com/kb/163409) . By default, the tool will only answer to File Server Service request, which is for SMB. The concept behind this is to target your answers, and be stealthier on the network. This also helps to ensure that you don’t break legitimate NBT-NS behavior. You can set the -r option via command line if you want to answer to the Workstation Service request name ",
+  "description": "LLMNR/NBT-NS/mDNS Poisoner This package contains Responder/MultiRelay, an LLMNR, NBT-NS and MDNS poisoner. It will answer to specific NBT-NS (NetBIOS Name Service) queries based on their name suffix (see: http://support.microsoft.com/kb/163409 ). By default, the tool will only answer to File Server Service request, which is for SMB. The concept behind this is to target your answers, and be stealthier on the network. This also helps to ensure that you don’t break legitimate NBT-NS behavior. You can set the -r option via command line if you want to answer to the Workstation Service request name ",
   "usage": [
    {
     "binary": "responder",
@@ -386,7 +386,7 @@
   "packages": [
    {
     "binary": "responder",
-    "desc": "LLMNR/NBT-NS/mDNS Poisoner This package contains Responder/MultiRelay, an LLMNR, NBT-NS and MDNS poisoner. It will answer to specific NBT-NS (NetBIOS Name Service) queries based on their name suffix (see: http://support.microsoft.com/kb/163409) . By default, the tool will only answer to File Server Service request, which is for SMB. The concept behind this is to target your answers, and be stealthier on the network. This also helps to ensure that you don’t break legitimate NBT-NS behavior. You can set the -r option via command line if you want to answer to the Workstation Service request name ",
+    "desc": "LLMNR/NBT-NS/mDNS Poisoner This package contains Responder/MultiRelay, an LLMNR, NBT-NS and MDNS poisoner. It will answer to specific NBT-NS (NetBIOS Name Service) queries based on their name suffix (see: http://support.microsoft.com/kb/163409 ). By default, the tool will only answer to File Server Service request, which is for SMB. The concept behind this is to target your answers, and be stealthier on the network. This also helps to ensure that you don’t break legitimate NBT-NS behavior. You can set the -r option via command line if you want to answer to the Workstation Service request name ",
     "install": "responder",
     "size": "4.26 MB"
    }
@@ -411,14 +411,14 @@
  "sharphound": {
   "tool": "sharphound",
   "title": "sharphound",
-  "description": "C# Data Collector for BloodHound This package contains the pre-built SharpHound.",
+  "description": "C# Data Collector for BloodHound This package contains the Windows .NET SharpHound collector and its PowerShell loader for gathering Active Directory relationships used by BloodHound.",
   "usage": [],
   "packages": [
    {
     "binary": "sharphound",
-    "desc": "C# Data Collector for BloodHound This package contains the pre-built SharpHound.",
+    "desc": "C# Data Collector for BloodHound This package contains the Windows .NET SharpHound collector and its PowerShell loader for gathering Active Directory relationships used by BloodHound.",
     "install": "sharphound",
-    "size": "3.10 MB"
+    "size": "3.15 MB"
    }
   ],
   "attack_category": "Discovery"
@@ -460,7 +460,7 @@
     "binary": "freerdp-sdl",
     "desc": "RDP client for Windows Terminal Services (SDL client) FreeRDP is a libre client/server implementation of the Remote Desktop Protocol (RDP). This package contains the SDL based client.",
     "install": "freerdp-sdl",
-    "size": "884 KB"
+    "size": "1017 KB"
    },
    {
     "binary": "freerdp-shadow-x11",
@@ -472,73 +472,73 @@
     "binary": "freerdp-wayland",
     "desc": "RDP client for Windows Terminal Services (wayland client) FreeRDP is a libre client/server implementation of the Remote Desktop Protocol (RDP). This package contains the wayland based client.",
     "install": "freerdp-wayland",
-    "size": "109 KB"
+    "size": "113 KB"
    },
    {
     "binary": "freerdp-x11",
     "desc": "RDP client for Windows Terminal Services (X11 client) FreeRDP is a libre client/server implementation of the Remote Desktop Protocol (RDP). This package contains the X11 based client.",
     "install": "freerdp-x11",
-    "size": "792 KB"
+    "size": "797 KB"
    },
    {
     "binary": "freerdp3-dev",
     "desc": "Free Remote Desktop Protocol library (development files) FreeRDP is a libre client/server implementation of the Remote Desktop Protocol (RDP). This package contains the FreeRDP development files.",
     "install": "freerdp3-dev",
-    "size": "1.26 MB"
+    "size": "1.29 MB"
    },
    {
     "binary": "freerdp3-proxy",
     "desc": "FreeRDP proxy server (transitional package) FreeRDP is a libre client/server implementation of the Remote Desktop Protocol (RDP). This package provides compatibility links for transition from freerdp3-proxy (freerdp-proxy3 binary) to freerdp-proxy (freerdp-proxy binary).",
     "install": "freerdp3-proxy",
-    "size": "189 KB"
+    "size": "207 KB"
    },
    {
     "binary": "freerdp3-proxy-modules",
     "desc": "FreeRDP Remote Desktop Protocol proxy module libraries (transitional package) FreeRDP is a libre client/server implementation of the Remote Desktop Protocol (RDP). This package is used to transition from freerdp3-proxy-modules to freerdp-proxy-modules.",
     "install": "freerdp3-proxy-modules",
-    "size": "184 KB"
+    "size": "202 KB"
    },
    {
     "binary": "freerdp3-sdl",
     "desc": "RDP client for Windows Terminal Services (SDL client transitional package) FreeRDP is a libre client/server implementation of the Remote Desktop Protocol (RDP). This package provides compatibility links for transition from freerdp3-sdl (sdl-freerdp3 binary) to freerdp-sdl (sdl-freerdp binary).",
     "install": "freerdp3-sdl",
-    "size": "189 KB"
+    "size": "207 KB"
    },
    {
     "binary": "freerdp3-shadow-x11",
     "desc": "FreeRDP x11 shadowing server (transitional package) FreeRDP is a libre client/server implementation of the Remote Desktop Protocol (RDP). This package provides compatibility links for transition from freerdp3-shadow-x11 (freerdp-shadow-cli3 binary) to freerdp-shadow-x11 (freerdp-shadow-cli binary).",
     "install": "freerdp3-shadow-x11",
-    "size": "189 KB"
+    "size": "207 KB"
    },
    {
     "binary": "freerdp3-wayland",
     "desc": "RDP client for Windows Terminal Services (wayland client transitional package) FreeRDP is a libre client/server implementation of the Remote Desktop Protocol (RDP). This package provides compatibility links for transition from freerdp3-wayland (wlfreerdp3 binary) to freerdp-wayland (wlfreerdp binary).",
     "install": "freerdp3-wayland",
-    "size": "189 KB"
+    "size": "207 KB"
    },
    {
     "binary": "freerdp3-x11",
     "desc": "RDP client for Windows Terminal Services (X11 client tramsitional package) FreeRDP is a libre client/server implementation of the Remote Desktop Protocol (RDP). This package provides compatibility links for transition from freerdp3-x11 (xfreerdp3 binary) to freerdp-x11 (xfreerdp binary).",
     "install": "freerdp3-x11",
-    "size": "189 KB"
+    "size": "207 KB"
    },
    {
     "binary": "libfreerdp-client3-3",
     "desc": "Free Remote Desktop Protocol library (client library) FreeRDP is a libre client/server implementation of the Remote Desktop Protocol (RDP). This package contains the shared library for common client functionality.",
     "install": "libfreerdp-client3-3",
-    "size": "866 KB"
+    "size": "943 KB"
    },
    {
     "binary": "libfreerdp-server-proxy3-3",
     "desc": "Free Remote Desktop Protocol library (proxy library) FreeRDP is a libre client/server implementation of the Remote Desktop Protocol (RDP). This package contains the shared library for proxying RDP connections.",
     "install": "libfreerdp-server-proxy3-3",
-    "size": "147 KB"
+    "size": "159 KB"
    },
    {
     "binary": "libfreerdp-server3-3",
     "desc": "Free Remote Desktop Protocol library (server library) FreeRDP is a libre client/server implementation of the Remote Desktop Protocol (RDP). This package contains the shared library with common server functionality.",
     "install": "libfreerdp-server3-3",
-    "size": "324 KB"
+    "size": "336 KB"
    },
    {
     "binary": "libfreerdp-shadow-subsystem3-3",
@@ -550,13 +550,13 @@
     "binary": "libfreerdp-shadow3-3",
     "desc": "FreeRDP Remote Desktop Protocol shadow libraries FreeRDP is a libre client/server implementation of the Remote Desktop Protocol (RDP). This package contains the shadow libraries.",
     "install": "libfreerdp-shadow3-3",
-    "size": "106 KB"
+    "size": "118 KB"
    },
    {
     "binary": "libfreerdp3-3",
     "desc": "Free Remote Desktop Protocol library (core library) FreeRDP is a libre client/server implementation of the Remote Desktop Protocol (RDP). This package contains the shared library with all core functionality.",
     "install": "libfreerdp3-3",
-    "size": "2.26 MB"
+    "size": "2.34 MB"
    },
    {
     "binary": "libwinpr-tools3-3",

@@ -117,7 +117,7 @@
     "binary": "airgeddon",
     "desc": "Multi-use bash script for Linux systems to audit wireless networks airgeddon is a menu driven 3rd party tools wrapper to audit wireless networks with many features.",
     "install": "airgeddon",
-    "size": "5.40 MB"
+    "size": "5.49 MB"
    }
   ],
   "attack_category": "Credential Access"
@@ -274,7 +274,7 @@
     "binary": "chirp",
     "desc": "Configuration tool for amateur radios CHIRP is a free, open-source tool for programming your amateur radio. It supports a large number of manufacturers and models, as well as provides a way to interface with multiple data sources and formats. CHIRP can handle data in the following formats:",
     "install": "chirp",
-    "size": "8.53 MB"
+    "size": "10.07 MB"
    }
   ],
   "attack_category": "Reconnaissance"
@@ -345,7 +345,7 @@
     "binary": "crackle",
     "desc": "Crack and decrypt BLE encryption crackle exploits a flaw in the BLE pairing process that allows an attacker to guess or very quickly brute force the TK (Temporary Key). With the TK and other data collected from the pairing process, the STK (Short Term Key) and later the LTK (Long Term Key) can be collected. With the STK and LTK, all communications between the master and the slave can be decrypted",
     "install": "crackle",
-    "size": "54 KB"
+    "size": "57 KB"
    }
   ],
   "attack_category": "Credential Access"
@@ -375,7 +375,7 @@
     "binary": "gnuradio",
     "desc": "GNU Radio Software Radio Toolkit GNU Radio provides signal processing blocks to implement software radios. It can be used with readily-available low-cost external RF hardware to create software-defined radios, or without hardware in a simulation-like environment. It is widely used in hobbyist, academic and commercial environments to support both wireless communications research and real-world radio systems. GNU Radio applications are primarily written using the Python programming language, while the supplied performance-critical signal processing path is implemented in C++ using processor floa",
     "install": "gnuradio",
-    "size": "24.31 MB"
+    "size": "26.41 MB"
    },
    {
     "binary": "gnuradio-dev",
@@ -393,31 +393,31 @@
     "binary": "libgnuradio-analog3.10.12",
     "desc": "Gnuradio analog functions Library for handling analog signal processing functions. These functions are also in gnuradio-core. Part of the main gnuradio build.",
     "install": "libgnuradio-analog3.10.12",
-    "size": "561 KB"
+    "size": "605 KB"
    },
    {
     "binary": "libgnuradio-audio3.10.12",
     "desc": "Gnuradio audio functions This is the gr-audio library, used to connect to audio sources (mic-in) and sinks (speaker-out) ports on a computer. The underlying hardware driver is system and OS dependent and this module should automatically discover the correct one to use. Part of the main gnuradio build.",
     "install": "libgnuradio-audio3.10.12",
-    "size": "401 KB"
+    "size": "409 KB"
    },
    {
     "binary": "libgnuradio-blocks3.10.12",
     "desc": "Gnuradio blocks functions Some non-signal processing blocks. These functions are also in gnuradio-core. Part of the main gnuradio build.",
     "install": "libgnuradio-blocks3.10.12",
-    "size": "2.87 MB"
+    "size": "3.01 MB"
    },
    {
     "binary": "libgnuradio-channels3.10.12",
     "desc": "Gnuradio channels functions Some channel oriented processing blocks. These functions are also in gnuradio-core. Part of the main gnuradio build.",
     "install": "libgnuradio-channels3.10.12",
-    "size": "485 KB"
+    "size": "493 KB"
    },
    {
     "binary": "libgnuradio-digital3.10.12",
     "desc": "Gnuradio digital communications functions All the functions for doing digital modulation and demodulation, including bpsk, qpsk, gmsk and ofdm signals. Part of the main gnuradio build.",
     "install": "libgnuradio-digital3.10.12",
-    "size": "1.54 MB"
+    "size": "1.62 MB"
    },
    {
     "binary": "libgnuradio-dtv3.10.12",
@@ -429,19 +429,19 @@
     "binary": "libgnuradio-fec3.10.12",
     "desc": "Gnuradio forward error correction support Handle forward error correction processing in gnuradio. Implements the GNU Radio FEC API, supporting encoders and decoders for no-op dummmy, repetition, and convolutional classes. Part of the main gnuradio build.",
     "install": "libgnuradio-fec3.10.12",
-    "size": "674 KB"
+    "size": "682 KB"
    },
    {
     "binary": "libgnuradio-fft3.10.12",
     "desc": "Gnuradio fast Fourier transform functions Library for Fourier transform techniques used in gnuradio. Uses single precision FFT from libfftw3-single3. Part of the main gnuradio build.",
     "install": "libgnuradio-fft3.10.12",
-    "size": "253 KB"
+    "size": "265 KB"
    },
    {
     "binary": "libgnuradio-filter3.10.12",
     "desc": "Gnuradio filter functions Library of filter blocks used in gnuradio. Implements FIR, IIR and FFT filters, as well as Polyphase filterbank and PFB arbitrary resampler methods. Part of the main gnuradio build.",
     "install": "libgnuradio-filter3.10.12",
-    "size": "969 KB"
+    "size": "1.00 MB"
    },
    {
     "binary": "libgnuradio-iio3.10.12",
@@ -453,31 +453,31 @@
     "binary": "libgnuradio-network3.10.12",
     "desc": "Gnuradio network library Library of blocks that implement UDP and TCP source and sink blocks supporting both IPv4 and IPv6. Part of the main gnuradio build.",
     "install": "libgnuradio-network3.10.12",
-    "size": "569 KB"
+    "size": "574 KB"
    },
    {
     "binary": "libgnuradio-pdu3.10.12",
     "desc": "Gnuradio streaming protocol library Protocol Data Units library provides signal processing blocks that operate on Protocol Data Unit format messages. Many such blocks are analogs of streaming API functionality. Part of the main gnuradio build.",
     "install": "libgnuradio-pdu3.10.12",
-    "size": "549 KB"
+    "size": "561 KB"
    },
    {
     "binary": "libgnuradio-pmt3.10.12",
     "desc": "Gnuradio pmt container library Polymorphic Types are opaque data types that are designed as generic containers of data that can be safely passed around between blocks and threads in GNU Radio. Part of the main gnuradio build.",
     "install": "libgnuradio-pmt3.10.12",
-    "size": "421 KB"
+    "size": "441 KB"
    },
    {
     "binary": "libgnuradio-qtgui3.10.12",
     "desc": "Gnuradio Qt graphical user interface functions QT-based graphical sinks for gnuradio applications. Implements opengl, raster and native plotting methods, and supports a QT Style Sheet (QSS) file to adjust the look. Part of the main gnuradio build.",
     "install": "libgnuradio-qtgui3.10.12",
-    "size": "1.81 MB"
+    "size": "1.86 MB"
    },
    {
     "binary": "libgnuradio-runtime3.10.12",
     "desc": "Gnuradio core runtime Top level component library. Defines core blocks. Handles settings for logging, performance counters, and control port. Part of the main gnuradio build.",
     "install": "libgnuradio-runtime3.10.12",
-    "size": "1.91 MB"
+    "size": "2.01 MB"
    },
    {
     "binary": "libgnuradio-soapy3.10.12",
@@ -489,7 +489,7 @@
     "binary": "libgnuradio-trellis3.10.12",
     "desc": "Gnuradio trellis modulation functions Library for trellis coding modulation, including the Viterbi Algorithm, Concatenated Coding and Turbo Decoding based upon finite state machine (FSM) class. Part of the main gnuradio build.",
     "install": "libgnuradio-trellis3.10.12",
-    "size": "965 KB"
+    "size": "1.02 MB"
    }
   ],
   "attack_category": "Reconnaissance"
@@ -504,7 +504,7 @@
     "binary": "gnuradio",
     "desc": "GNU Radio Software Radio Toolkit GNU Radio provides signal processing blocks to implement software radios. It can be used with readily-available low-cost external RF hardware to create software-defined radios, or without hardware in a simulation-like environment. It is widely used in hobbyist, academic and commercial environments to support both wireless communications research and real-world radio systems. GNU Radio applications are primarily written using the Python programming language, while the supplied performance-critical signal processing path is implemented in C++ using processor floa",
     "install": "gnuradio",
-    "size": "24.31 MB"
+    "size": "26.41 MB"
    },
    {
     "binary": "gnuradio-dev",
@@ -522,31 +522,31 @@
     "binary": "libgnuradio-analog3.10.12",
     "desc": "Gnuradio analog functions Library for handling analog signal processing functions. These functions are also in gnuradio-core. Part of the main gnuradio build.",
     "install": "libgnuradio-analog3.10.12",
-    "size": "561 KB"
+    "size": "605 KB"
    },
    {
     "binary": "libgnuradio-audio3.10.12",
     "desc": "Gnuradio audio functions This is the gr-audio library, used to connect to audio sources (mic-in) and sinks (speaker-out) ports on a computer. The underlying hardware driver is system and OS dependent and this module should automatically discover the correct one to use. Part of the main gnuradio build.",
     "install": "libgnuradio-audio3.10.12",
-    "size": "401 KB"
+    "size": "409 KB"
    },
    {
     "binary": "libgnuradio-blocks3.10.12",
     "desc": "Gnuradio blocks functions Some non-signal processing blocks. These functions are also in gnuradio-core. Part of the main gnuradio build.",
     "install": "libgnuradio-blocks3.10.12",
-    "size": "2.87 MB"
+    "size": "3.01 MB"
    },
    {
     "binary": "libgnuradio-channels3.10.12",
     "desc": "Gnuradio channels functions Some channel oriented processing blocks. These functions are also in gnuradio-core. Part of the main gnuradio build.",
     "install": "libgnuradio-channels3.10.12",
-    "size": "485 KB"
+    "size": "493 KB"
    },
    {
     "binary": "libgnuradio-digital3.10.12",
     "desc": "Gnuradio digital communications functions All the functions for doing digital modulation and demodulation, including bpsk, qpsk, gmsk and ofdm signals. Part of the main gnuradio build.",
     "install": "libgnuradio-digital3.10.12",
-    "size": "1.54 MB"
+    "size": "1.62 MB"
    },
    {
     "binary": "libgnuradio-dtv3.10.12",
@@ -558,19 +558,19 @@
     "binary": "libgnuradio-fec3.10.12",
     "desc": "Gnuradio forward error correction support Handle forward error correction processing in gnuradio. Implements the GNU Radio FEC API, supporting encoders and decoders for no-op dummmy, repetition, and convolutional classes. Part of the main gnuradio build.",
     "install": "libgnuradio-fec3.10.12",
-    "size": "674 KB"
+    "size": "682 KB"
    },
    {
     "binary": "libgnuradio-fft3.10.12",
     "desc": "Gnuradio fast Fourier transform functions Library for Fourier transform techniques used in gnuradio. Uses single precision FFT from libfftw3-single3. Part of the main gnuradio build.",
     "install": "libgnuradio-fft3.10.12",
-    "size": "253 KB"
+    "size": "265 KB"
    },
    {
     "binary": "libgnuradio-filter3.10.12",
     "desc": "Gnuradio filter functions Library of filter blocks used in gnuradio. Implements FIR, IIR and FFT filters, as well as Polyphase filterbank and PFB arbitrary resampler methods. Part of the main gnuradio build.",
     "install": "libgnuradio-filter3.10.12",
-    "size": "969 KB"
+    "size": "1.00 MB"
    },
    {
     "binary": "libgnuradio-iio3.10.12",
@@ -582,31 +582,31 @@
     "binary": "libgnuradio-network3.10.12",
     "desc": "Gnuradio network library Library of blocks that implement UDP and TCP source and sink blocks supporting both IPv4 and IPv6. Part of the main gnuradio build.",
     "install": "libgnuradio-network3.10.12",
-    "size": "569 KB"
+    "size": "574 KB"
    },
    {
     "binary": "libgnuradio-pdu3.10.12",
     "desc": "Gnuradio streaming protocol library Protocol Data Units library provides signal processing blocks that operate on Protocol Data Unit format messages. Many such blocks are analogs of streaming API functionality. Part of the main gnuradio build.",
     "install": "libgnuradio-pdu3.10.12",
-    "size": "549 KB"
+    "size": "561 KB"
    },
    {
     "binary": "libgnuradio-pmt3.10.12",
     "desc": "Gnuradio pmt container library Polymorphic Types are opaque data types that are designed as generic containers of data that can be safely passed around between blocks and threads in GNU Radio. Part of the main gnuradio build.",
     "install": "libgnuradio-pmt3.10.12",
-    "size": "421 KB"
+    "size": "441 KB"
    },
    {
     "binary": "libgnuradio-qtgui3.10.12",
     "desc": "Gnuradio Qt graphical user interface functions QT-based graphical sinks for gnuradio applications. Implements opengl, raster and native plotting methods, and supports a QT Style Sheet (QSS) file to adjust the look. Part of the main gnuradio build.",
     "install": "libgnuradio-qtgui3.10.12",
-    "size": "1.81 MB"
+    "size": "1.86 MB"
    },
    {
     "binary": "libgnuradio-runtime3.10.12",
     "desc": "Gnuradio core runtime Top level component library. Defines core blocks. Handles settings for logging, performance counters, and control port. Part of the main gnuradio build.",
     "install": "libgnuradio-runtime3.10.12",
-    "size": "1.91 MB"
+    "size": "2.01 MB"
    },
    {
     "binary": "libgnuradio-soapy3.10.12",
@@ -618,7 +618,7 @@
     "binary": "libgnuradio-trellis3.10.12",
     "desc": "Gnuradio trellis modulation functions Library for trellis coding modulation, including the Viterbi Algorithm, Concatenated Coding and Turbo Decoding based upon finite state machine (FSM) class. Part of the main gnuradio build.",
     "install": "libgnuradio-trellis3.10.12",
-    "size": "965 KB"
+    "size": "1.02 MB"
    }
   ],
   "attack_category": "Reconnaissance"
@@ -686,121 +686,121 @@
     "binary": "kismet",
     "desc": "Wireless network and device detector (metapackage) Kismet is a wireless network and device detector, sniffer, wardriving tool, and WIDS (wireless intrusion detection) framework. Kismet works with Wi-Fi interfaces, Bluetooth interfaces, some SDR (software defined radio) hardware like the RTLSDR, and other specialized capture hardware.",
     "install": "kismet",
-    "size": "23 KB"
+    "size": "22 KB"
    },
    {
     "binary": "kismet-capture-antsdr-droneid",
     "desc": "Capture driver for Kismet Kismet is a wireless network and device detector, sniffer, wardriving tool, and WIDS (wireless intrusion detection) framework. Kismet works with Wi-Fi interfaces, Bluetooth interfaces, some SDR (software defined radio) hardware like the RTLSDR, and other specialized capture hardware.",
     "install": "kismet-capture-antsdr-droneid",
-    "size": "190 KB"
+    "size": "187 KB"
    },
    {
     "binary": "kismet-capture-bladerf-wiphy",
     "desc": "Kismet capture driver bladerf wiphy Kismet is a wireless network and device detector, sniffer, wardriving tool, and WIDS (wireless intrusion detection) framework. Kismet works with Wi-Fi interfaces, Bluetooth interfaces, some SDR (software defined radio) hardware like the RTLSDR, and other specialized capture hardware.",
     "install": "kismet-capture-bladerf-wiphy",
-    "size": "202 KB"
+    "size": "199 KB"
+   },
+   {
+    "binary": "kismet-capture-catsniffer-zigbee",
+    "desc": "Kismet capture driver catsniffer zigbee Kismet is a wireless network and device detector, sniffer, wardriving tool, and WIDS (wireless intrusion detection) framework. Kismet works with Wi-Fi interfaces, Bluetooth interfaces, some SDR (software defined radio) hardware like the RTLSDR, and other specialized capture hardware.",
+    "install": "kismet-capture-catsniffer-zigbee",
+    "size": "195 KB"
+   },
+   {
+    "binary": "kismet-capture-cell-at",
+    "desc": "Kismet capture driver cell at Kismet is a wireless network and device detector, sniffer, wardriving tool, and WIDS (wireless intrusion detection) framework. Kismet works with Wi-Fi interfaces, Bluetooth interfaces, some SDR (software defined radio) hardware like the RTLSDR, and other specialized capture hardware.",
+    "install": "kismet-capture-cell-at",
+    "size": "407 KB"
+   },
+   {
+    "binary": "kismet-capture-cell-diag",
+    "desc": "Kismet capture driver cell diag Kismet is a wireless network and device detector, sniffer, wardriving tool, and WIDS (wireless intrusion detection) framework. Kismet works with Wi-Fi interfaces, Bluetooth interfaces, some SDR (software defined radio) hardware like the RTLSDR, and other specialized capture hardware.",
+    "install": "kismet-capture-cell-diag",
+    "size": "755 KB"
    },
    {
     "binary": "kismet-capture-common",
     "desc": "Kismet Capture common helper Kismet is a wireless network and device detector, sniffer, wardriving tool, and WIDS (wireless intrusion detection) framework. Kismet works with Wi-Fi interfaces, Bluetooth interfaces, some SDR (software defined radio) hardware like the RTLSDR, and other specialized capture hardware.",
     "install": "kismet-capture-common",
-    "size": "42 KB"
+    "size": "41 KB"
    },
    {
     "binary": "kismet-capture-freaklabs-zigbee",
     "desc": "Kismet Freaklabs Zigbee datasource Kismet is a wireless network and device detector, sniffer, wardriving tool, and WIDS (wireless intrusion detection) framework. Kismet works with Wi-Fi interfaces, Bluetooth interfaces, some SDR (software defined radio) hardware like the RTLSDR, and other specialized capture hardware.",
     "install": "kismet-capture-freaklabs-zigbee",
-    "size": "197 KB"
+    "size": "187 KB"
    },
    {
     "binary": "kismet-capture-hak5-wifi-coconut",
     "desc": "Kismet capture helper for WiFi Coconut Kismet is a wireless network and device detector, sniffer, wardriving tool, and WIDS (wireless intrusion detection) framework. Kismet works with Wi-Fi interfaces, Bluetooth interfaces, some SDR (software defined radio) hardware like the RTLSDR, and other specialized capture hardware.",
     "install": "kismet-capture-hak5-wifi-coconut",
-    "size": "324 KB"
+    "size": "307 KB"
    },
    {
     "binary": "kismet-capture-linux-bluetooth",
     "desc": "Kismet Linux Bluetooth capture helper Kismet is a wireless network and device detector, sniffer, wardriving tool, and WIDS (wireless intrusion detection) framework. Kismet works with Wi-Fi interfaces, Bluetooth interfaces, some SDR (software defined radio) hardware like the RTLSDR, and other specialized capture hardware.",
     "install": "kismet-capture-linux-bluetooth",
-    "size": "204 KB"
+    "size": "203 KB"
    },
    {
     "binary": "kismet-capture-linux-wifi",
     "desc": "Kismet Linux Wi-Fi capture helper Kismet is a wireless network and device detector, sniffer, wardriving tool, and WIDS (wireless intrusion detection) framework. Kismet works with Wi-Fi interfaces, Bluetooth interfaces, some SDR (software defined radio) hardware like the RTLSDR, and other specialized capture hardware.",
     "install": "kismet-capture-linux-wifi",
-    "size": "281 KB"
+    "size": "260 KB"
+   },
+   {
+    "binary": "kismet-capture-lorapipe",
+    "desc": "Kismet capture driver lorapipe Kismet is a wireless network and device detector, sniffer, wardriving tool, and WIDS (wireless intrusion detection) framework. Kismet works with Wi-Fi interfaces, Bluetooth interfaces, some SDR (software defined radio) hardware like the RTLSDR, and other specialized capture hardware.",
+    "install": "kismet-capture-lorapipe",
+    "size": "207 KB"
+   },
+   {
+    "binary": "kismet-capture-mm8108-halow",
+    "desc": "Kismet capture driver mm8108 halow Kismet is a wireless network and device detector, sniffer, wardriving tool, and WIDS (wireless intrusion detection) framework. Kismet works with Wi-Fi interfaces, Bluetooth interfaces, some SDR (software defined radio) hardware like the RTLSDR, and other specialized capture hardware.",
+    "install": "kismet-capture-mm8108-halow",
+    "size": "4.72 MB"
    },
    {
     "binary": "kismet-capture-nrf-51822",
     "desc": "Kismet NRF51822 BTLE Sniffer capture helper Kismet is a wireless network and device detector, sniffer, wardriving tool, and WIDS (wireless intrusion detection) framework. Kismet works with Wi-Fi interfaces, Bluetooth interfaces, some SDR (software defined radio) hardware like the RTLSDR, and other specialized capture hardware.",
     "install": "kismet-capture-nrf-51822",
-    "size": "196 KB"
+    "size": "187 KB"
    },
    {
     "binary": "kismet-capture-nrf-52840",
     "desc": "Kismet NRF52840 BTLE Sniffer capture helper Kismet is a wireless network and device detector, sniffer, wardriving tool, and WIDS (wireless intrusion detection) framework. Kismet works with Wi-Fi interfaces, Bluetooth interfaces, some SDR (software defined radio) hardware like the RTLSDR, and other specialized capture hardware.",
     "install": "kismet-capture-nrf-52840",
-    "size": "200 KB"
+    "size": "187 KB"
    },
    {
     "binary": "kismet-capture-nrf-mousejack",
     "desc": "Kismet nRF MouseJack capture helper Kismet is a wireless network and device detector, sniffer, wardriving tool, and WIDS (wireless intrusion detection) framework. Kismet works with Wi-Fi interfaces, Bluetooth interfaces, some SDR (software defined radio) hardware like the RTLSDR, and other specialized capture hardware.",
     "install": "kismet-capture-nrf-mousejack",
-    "size": "200 KB"
+    "size": "191 KB"
    },
    {
     "binary": "kismet-capture-nxp-kw41z",
     "desc": "Kismet NXP KW41Z BTLE and Zigbee Sniffer capture helper Kismet is a wireless network and device detector, sniffer, wardriving tool, and WIDS (wireless intrusion detection) framework. Kismet works with Wi-Fi interfaces, Bluetooth interfaces, some SDR (software defined radio) hardware like the RTLSDR, and other specialized capture hardware.",
     "install": "kismet-capture-nxp-kw41z",
-    "size": "204 KB"
+    "size": "195 KB"
    },
    {
     "binary": "kismet-capture-radiacode-usb",
     "desc": "Capture driver for Kismet, radiacode usb Kismet is a wireless network and device detector, sniffer, wardriving tool, and WIDS (wireless intrusion detection) framework. Kismet works with Wi-Fi interfaces, Bluetooth interfaces, some SDR (software defined radio) hardware like the RTLSDR, and other specialized capture hardware.",
     "install": "kismet-capture-radiacode-usb",
-    "size": "198 KB"
+    "size": "195 KB"
    },
    {
     "binary": "kismet-capture-rtl433",
     "desc": "Kismet rtl_433 datasource Kismet is a wireless network and device detector, sniffer, wardriving tool, and WIDS (wireless intrusion detection) framework. Kismet works with Wi-Fi interfaces, Bluetooth interfaces, some SDR (software defined radio) hardware like the RTLSDR, and other specialized capture hardware.",
     "install": "kismet-capture-rtl433",
-    "size": "197 KB"
+    "size": "187 KB"
    },
    {
     "binary": "kismet-capture-rtladsb",
     "desc": "Kismet rtladsb datasource Kismet is a wireless network and device detector, sniffer, wardriving tool, and WIDS (wireless intrusion detection) framework. Kismet works with Wi-Fi interfaces, Bluetooth interfaces, some SDR (software defined radio) hardware like the RTLSDR, and other specialized capture hardware.",
     "install": "kismet-capture-rtladsb",
-    "size": "202 KB"
-   },
-   {
-    "binary": "kismet-capture-rz-killerbee",
-    "desc": "Kismet Killerbee Sniffer capture helper Kismet is a wireless network and device detector, sniffer, wardriving tool, and WIDS (wireless intrusion detection) framework. Kismet works with Wi-Fi interfaces, Bluetooth interfaces, some SDR (software defined radio) hardware like the RTLSDR, and other specialized capture hardware.",
-    "install": "kismet-capture-rz-killerbee",
-    "size": "204 KB"
-   },
-   {
-    "binary": "kismet-capture-serial-radview",
-    "desc": "Kismet capture driver serial radview Kismet is a wireless network and device detector, sniffer, wardriving tool, and WIDS (wireless intrusion detection) framework. Kismet works with Wi-Fi interfaces, Bluetooth interfaces, some SDR (software defined radio) hardware like the RTLSDR, and other specialized capture hardware.",
-    "install": "kismet-capture-serial-radview",
-    "size": "190 KB"
-   },
-   {
-    "binary": "kismet-capture-ti-cc-2531",
-    "desc": "Kismet TICC2531 802.15.4 Zigbee Sniffer capture helper Kismet is a wireless network and device detector, sniffer, wardriving tool, and WIDS (wireless intrusion detection) framework. Kismet works with Wi-Fi interfaces, Bluetooth interfaces, some SDR (software defined radio) hardware like the RTLSDR, and other specialized capture hardware.",
-    "install": "kismet-capture-ti-cc-2531",
-    "size": "204 KB"
-   },
-   {
-    "binary": "kismet-capture-ti-cc-2540",
-    "desc": "Kismet TICC2540 BTLE Sniffer capture helper Kismet is a wireless network and device detector, sniffer, wardriving tool, and WIDS (wireless intrusion detection) framework. Kismet works with Wi-Fi interfaces, Bluetooth interfaces, some SDR (software defined radio) hardware like the RTLSDR, and other specialized capture hardware.",
-    "install": "kismet-capture-ti-cc-2540",
-    "size": "204 KB"
-   },
-   {
-    "binary": "kismet-capture-ubertooth-one",
-    "desc": "Kismet Ubertooth One BT Sniffer capture helper Kismet is a wireless network and device detector, sniffer, wardriving tool, and WIDS (wireless intrusion detection) framework. Kismet works with Wi-Fi interfaces, Bluetooth interfaces, some SDR (software defined radio) hardware like the RTLSDR, and other specialized capture hardware.",
-    "install": "kismet-capture-ubertooth-one",
-    "size": "200 KB"
+    "size": "196 KB"
    }
   ],
   "attack_category": "Reconnaissance"
@@ -1140,7 +1140,7 @@
     "binary": "wifite",
     "desc": "Python script to automate wireless auditing using aircrack-ng tools Wifite is a tool to audit WEP or WPA encrypted wireless networks. It uses aircrack-ng, pyrit, reaver, tshark tools to perform the audit. This tool is customizable to be automated with only a few arguments and can be trusted to run without supervision.",
     "install": "wifite",
-    "size": "8.01 MB"
+    "size": "2.06 MB"
    }
   ],
   "attack_category": "Credential Access"

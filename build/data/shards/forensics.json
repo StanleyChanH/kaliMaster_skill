@@ -59,7 +59,7 @@
     "binary": "binwalk3",
     "desc": "Tool library for analyzing binary blobs and executable code Binwalk is a tool for identifying, and optionally extracting, files and data that have been embedded inside of other files. While its primary focus is firmware analysis, it supports a wide variety of file and data types.",
     "install": "binwalk3",
-    "size": "3.88 MB"
+    "size": "3.60 MB"
    },
    {
     "binary": "librust-binwalk-dev",
@@ -92,19 +92,19 @@
     "binary": "libtsk-dev",
     "desc": "Library for forensics analysis (development files) The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesystems jou",
     "install": "libtsk-dev",
-    "size": "2.71 MB"
+    "size": "2.77 MB"
    },
    {
     "binary": "libtsk23",
     "desc": "Library for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine files",
     "install": "libtsk23",
-    "size": "1.05 MB"
+    "size": "1.08 MB"
    },
    {
     "binary": "sleuthkit",
     "desc": "Tools for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesys",
     "install": "sleuthkit",
-    "size": "1.09 MB"
+    "size": "1.10 MB"
    }
   ],
   "attack_category": "Forensics"
@@ -131,19 +131,19 @@
     "binary": "libtsk-dev",
     "desc": "Library for forensics analysis (development files) The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesystems jou",
     "install": "libtsk-dev",
-    "size": "2.71 MB"
+    "size": "2.77 MB"
    },
    {
     "binary": "libtsk23",
     "desc": "Library for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine files",
     "install": "libtsk23",
-    "size": "1.05 MB"
+    "size": "1.08 MB"
    },
    {
     "binary": "sleuthkit",
     "desc": "Tools for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesys",
     "install": "sleuthkit",
-    "size": "1.09 MB"
+    "size": "1.10 MB"
    }
   ],
   "attack_category": "Forensics"
@@ -170,19 +170,19 @@
     "binary": "libtsk-dev",
     "desc": "Library for forensics analysis (development files) The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesystems jou",
     "install": "libtsk-dev",
-    "size": "2.71 MB"
+    "size": "2.77 MB"
    },
    {
     "binary": "libtsk23",
     "desc": "Library for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine files",
     "install": "libtsk23",
-    "size": "1.05 MB"
+    "size": "1.08 MB"
    },
    {
     "binary": "sleuthkit",
     "desc": "Tools for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesys",
     "install": "sleuthkit",
-    "size": "1.09 MB"
+    "size": "1.10 MB"
    }
   ],
   "attack_category": "Forensics"
@@ -209,19 +209,19 @@
     "binary": "libtsk-dev",
     "desc": "Library for forensics analysis (development files) The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesystems jou",
     "install": "libtsk-dev",
-    "size": "2.71 MB"
+    "size": "2.77 MB"
    },
    {
     "binary": "libtsk23",
     "desc": "Library for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine files",
     "install": "libtsk23",
-    "size": "1.05 MB"
+    "size": "1.08 MB"
    },
    {
     "binary": "sleuthkit",
     "desc": "Tools for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesys",
     "install": "sleuthkit",
-    "size": "1.09 MB"
+    "size": "1.10 MB"
    }
   ],
   "attack_category": "Forensics"
@@ -265,7 +265,7 @@
     "binary": "chkrootkit",
     "desc": "Rootkit detector The chkrootkit security scanner searches for signs that the system is infected with a ‘rootkit’. Rootkits are a form of malware that seek to exploit security flaws to grant unauthorised access to a computer or its services, generally for malicious purposes. chkrootkit can identify signs of over 70 different rootkits (see the project’s website for a list).",
     "install": "chkrootkit",
-    "size": "987 KB"
+    "size": "988 KB"
    }
   ],
   "attack_category": "Forensics"
@@ -424,19 +424,19 @@
     "binary": "libtsk-dev",
     "desc": "Library for forensics analysis (development files) The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesystems jou",
     "install": "libtsk-dev",
-    "size": "2.71 MB"
+    "size": "2.77 MB"
    },
    {
     "binary": "libtsk23",
     "desc": "Library for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine files",
     "install": "libtsk23",
-    "size": "1.05 MB"
+    "size": "1.08 MB"
    },
    {
     "binary": "sleuthkit",
     "desc": "Tools for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesys",
     "install": "sleuthkit",
-    "size": "1.09 MB"
+    "size": "1.10 MB"
    }
   ],
   "attack_category": "Forensics"
@@ -463,19 +463,19 @@
     "binary": "libtsk-dev",
     "desc": "Library for forensics analysis (development files) The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesystems jou",
     "install": "libtsk-dev",
-    "size": "2.71 MB"
+    "size": "2.77 MB"
    },
    {
     "binary": "libtsk23",
     "desc": "Library for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine files",
     "install": "libtsk23",
-    "size": "1.05 MB"
+    "size": "1.08 MB"
    },
    {
     "binary": "sleuthkit",
     "desc": "Tools for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesys",
     "install": "sleuthkit",
-    "size": "1.09 MB"
+    "size": "1.10 MB"
    }
   ],
   "attack_category": "Forensics"
@@ -531,19 +531,19 @@
     "binary": "libtsk-dev",
     "desc": "Library for forensics analysis (development files) The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesystems jou",
     "install": "libtsk-dev",
-    "size": "2.71 MB"
+    "size": "2.77 MB"
    },
    {
     "binary": "libtsk23",
     "desc": "Library for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine files",
     "install": "libtsk23",
-    "size": "1.05 MB"
+    "size": "1.08 MB"
    },
    {
     "binary": "sleuthkit",
     "desc": "Tools for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesys",
     "install": "sleuthkit",
-    "size": "1.09 MB"
+    "size": "1.10 MB"
    }
   ],
   "attack_category": "Forensics"
@@ -685,14 +685,14 @@
  "hexwalk": {
   "tool": "hexwalk",
   "title": "hexwalk",
-  "description": "Hex analyzer, editor and viewer HexWalk is an Hex editor, viewer, analyzer based on opensource projects like qhexedit2, binwalk and QT It is cross platform and has plenty of features: Updated on: 2025-Dec-09",
+  "description": "Hex editor, viewer and binary analyzer HexWalk is a Qt-based hex editor, viewer and binary analyzer aimed at reverse engineering and firmware analysis. Features include: The 7zip (or legacy p7zip-full) package is recommended to enable the archive extraction features of the embedded HexDig scanner.",
   "usage": [],
   "packages": [
    {
     "binary": "hexwalk",
-    "desc": "Hex analyzer, editor and viewer HexWalk is an Hex editor, viewer, analyzer based on opensource projects like qhexedit2, binwalk and QT It is cross platform and has plenty of features: Updated on: 2025-Dec-09",
+    "desc": "Hex editor, viewer and binary analyzer HexWalk is a Qt-based hex editor, viewer and binary analyzer aimed at reverse engineering and firmware analysis. Features include: The 7zip (or legacy p7zip-full) package is recommended to enable the archive extraction features of the embedded HexDig scanner.",
     "install": "hexwalk",
-    "size": "936 KB"
+    "size": "1.91 MB"
    }
   ],
   "attack_category": "Forensics"
@@ -719,19 +719,19 @@
     "binary": "libtsk-dev",
     "desc": "Library for forensics analysis (development files) The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesystems jou",
     "install": "libtsk-dev",
-    "size": "2.71 MB"
+    "size": "2.77 MB"
    },
    {
     "binary": "libtsk23",
     "desc": "Library for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine files",
     "install": "libtsk23",
-    "size": "1.05 MB"
+    "size": "1.08 MB"
    },
    {
     "binary": "sleuthkit",
     "desc": "Tools for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesys",
     "install": "sleuthkit",
-    "size": "1.09 MB"
+    "size": "1.10 MB"
    }
   ],
   "attack_category": "Forensics"
@@ -758,19 +758,19 @@
     "binary": "libtsk-dev",
     "desc": "Library for forensics analysis (development files) The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesystems jou",
     "install": "libtsk-dev",
-    "size": "2.71 MB"
+    "size": "2.77 MB"
    },
    {
     "binary": "libtsk23",
     "desc": "Library for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine files",
     "install": "libtsk23",
-    "size": "1.05 MB"
+    "size": "1.08 MB"
    },
    {
     "binary": "sleuthkit",
     "desc": "Tools for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesys",
     "install": "sleuthkit",
-    "size": "1.09 MB"
+    "size": "1.10 MB"
    }
   ],
   "attack_category": "Forensics"
@@ -797,19 +797,19 @@
     "binary": "libtsk-dev",
     "desc": "Library for forensics analysis (development files) The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesystems jou",
     "install": "libtsk-dev",
-    "size": "2.71 MB"
+    "size": "2.77 MB"
    },
    {
     "binary": "libtsk23",
     "desc": "Library for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine files",
     "install": "libtsk23",
-    "size": "1.05 MB"
+    "size": "1.08 MB"
    },
    {
     "binary": "sleuthkit",
     "desc": "Tools for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesys",
     "install": "sleuthkit",
-    "size": "1.09 MB"
+    "size": "1.10 MB"
    }
   ],
   "attack_category": "Forensics"
@@ -836,19 +836,19 @@
     "binary": "libtsk-dev",
     "desc": "Library for forensics analysis (development files) The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesystems jou",
     "install": "libtsk-dev",
-    "size": "2.71 MB"
+    "size": "2.77 MB"
    },
    {
     "binary": "libtsk23",
     "desc": "Library for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine files",
     "install": "libtsk23",
-    "size": "1.05 MB"
+    "size": "1.08 MB"
    },
    {
     "binary": "sleuthkit",
     "desc": "Tools for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesys",
     "install": "sleuthkit",
-    "size": "1.09 MB"
+    "size": "1.10 MB"
    }
   ],
   "attack_category": "Forensics"
@@ -875,19 +875,19 @@
     "binary": "libtsk-dev",
     "desc": "Library for forensics analysis (development files) The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesystems jou",
     "install": "libtsk-dev",
-    "size": "2.71 MB"
+    "size": "2.77 MB"
    },
    {
     "binary": "libtsk23",
     "desc": "Library for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine files",
     "install": "libtsk23",
-    "size": "1.05 MB"
+    "size": "1.08 MB"
    },
    {
     "binary": "sleuthkit",
     "desc": "Tools for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesys",
     "install": "sleuthkit",
-    "size": "1.09 MB"
+    "size": "1.10 MB"
    }
   ],
   "attack_category": "Forensics"
@@ -914,19 +914,19 @@
     "binary": "libtsk-dev",
     "desc": "Library for forensics analysis (development files) The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesystems jou",
     "install": "libtsk-dev",
-    "size": "2.71 MB"
+    "size": "2.77 MB"
    },
    {
     "binary": "libtsk23",
     "desc": "Library for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine files",
     "install": "libtsk23",
-    "size": "1.05 MB"
+    "size": "1.08 MB"
    },
    {
     "binary": "sleuthkit",
     "desc": "Tools for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesys",
     "install": "sleuthkit",
-    "size": "1.09 MB"
+    "size": "1.10 MB"
    }
   ],
   "attack_category": "Forensics"
@@ -953,19 +953,19 @@
     "binary": "libtsk-dev",
     "desc": "Library for forensics analysis (development files) The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesystems jou",
     "install": "libtsk-dev",
-    "size": "2.71 MB"
+    "size": "2.77 MB"
    },
    {
     "binary": "libtsk23",
     "desc": "Library for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine files",
     "install": "libtsk23",
-    "size": "1.05 MB"
+    "size": "1.08 MB"
    },
    {
     "binary": "sleuthkit",
     "desc": "Tools for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesys",
     "install": "sleuthkit",
-    "size": "1.09 MB"
+    "size": "1.10 MB"
    }
   ],
   "attack_category": "Forensics"
@@ -992,19 +992,19 @@
     "binary": "libtsk-dev",
     "desc": "Library for forensics analysis (development files) The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesystems jou",
     "install": "libtsk-dev",
-    "size": "2.71 MB"
+    "size": "2.77 MB"
    },
    {
     "binary": "libtsk23",
     "desc": "Library for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine files",
     "install": "libtsk23",
-    "size": "1.05 MB"
+    "size": "1.08 MB"
    },
    {
     "binary": "sleuthkit",
     "desc": "Tools for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesys",
     "install": "sleuthkit",
-    "size": "1.09 MB"
+    "size": "1.10 MB"
    }
   ],
   "attack_category": "Forensics"
@@ -1031,19 +1031,19 @@
     "binary": "libtsk-dev",
     "desc": "Library for forensics analysis (development files) The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesystems jou",
     "install": "libtsk-dev",
-    "size": "2.71 MB"
+    "size": "2.77 MB"
    },
    {
     "binary": "libtsk23",
     "desc": "Library for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine files",
     "install": "libtsk23",
-    "size": "1.05 MB"
+    "size": "1.08 MB"
    },
    {
     "binary": "sleuthkit",
     "desc": "Tools for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesys",
     "install": "sleuthkit",
-    "size": "1.09 MB"
+    "size": "1.10 MB"
    }
   ],
   "attack_category": "Forensics"
@@ -1070,19 +1070,19 @@
     "binary": "libtsk-dev",
     "desc": "Library for forensics analysis (development files) The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesystems jou",
     "install": "libtsk-dev",
-    "size": "2.71 MB"
+    "size": "2.77 MB"
    },
    {
     "binary": "libtsk23",
     "desc": "Library for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine files",
     "install": "libtsk23",
-    "size": "1.05 MB"
+    "size": "1.08 MB"
    },
    {
     "binary": "sleuthkit",
     "desc": "Tools for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesys",
     "install": "sleuthkit",
-    "size": "1.09 MB"
+    "size": "1.10 MB"
    }
   ],
   "attack_category": "Forensics"
@@ -1139,19 +1139,19 @@
     "binary": "libtsk-dev",
     "desc": "Library for forensics analysis (development files) The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesystems jou",
     "install": "libtsk-dev",
-    "size": "2.71 MB"
+    "size": "2.77 MB"
    },
    {
     "binary": "libtsk23",
     "desc": "Library for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine files",
     "install": "libtsk23",
-    "size": "1.05 MB"
+    "size": "1.08 MB"
    },
    {
     "binary": "sleuthkit",
     "desc": "Tools for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesys",
     "install": "sleuthkit",
-    "size": "1.09 MB"
+    "size": "1.10 MB"
    }
   ],
   "attack_category": "Forensics"
@@ -1178,19 +1178,19 @@
     "binary": "libtsk-dev",
     "desc": "Library for forensics analysis (development files) The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesystems jou",
     "install": "libtsk-dev",
-    "size": "2.71 MB"
+    "size": "2.77 MB"
    },
    {
     "binary": "libtsk23",
     "desc": "Library for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine files",
     "install": "libtsk23",
-    "size": "1.05 MB"
+    "size": "1.08 MB"
    },
    {
     "binary": "sleuthkit",
     "desc": "Tools for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesys",
     "install": "sleuthkit",
-    "size": "1.09 MB"
+    "size": "1.10 MB"
    }
   ],
   "attack_category": "Forensics"
@@ -1217,19 +1217,19 @@
     "binary": "libtsk-dev",
     "desc": "Library for forensics analysis (development files) The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesystems jou",
     "install": "libtsk-dev",
-    "size": "2.71 MB"
+    "size": "2.77 MB"
    },
    {
     "binary": "libtsk23",
     "desc": "Library for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine files",
     "install": "libtsk23",
-    "size": "1.05 MB"
+    "size": "1.08 MB"
    },
    {
     "binary": "sleuthkit",
     "desc": "Tools for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesys",
     "install": "sleuthkit",
-    "size": "1.09 MB"
+    "size": "1.10 MB"
    }
   ],
   "attack_category": "Forensics"
@@ -1349,13 +1349,13 @@
     "binary": "qphotorec",
     "desc": "Graphical interface for the PhotoRec file recovery tool QPhotoRec is a Qt-based graphical user interface for PhotoRec, the file data recovery software designed to recover lost files from digital camera memory, hard disks and other media. It provides the same recovery capabilities as the command line PhotoRec tool in a point-and-click interface.",
     "install": "qphotorec",
-    "size": "896 KB"
+    "size": "897 KB"
    },
    {
     "binary": "testdisk",
     "desc": "Partition scanner and disk recovery tool TestDisk checks the partition and boot sectors of your disks. It is very useful in forensics, recovering lost partitions. It works with : The companion file recovery tool PhotoRec is shipped in the photorec package, and its graphical interface in the qphotorec package.",
     "install": "testdisk",
-    "size": "528 KB"
+    "size": "529 KB"
    }
   ],
   "attack_category": "Forensics"
@@ -1460,7 +1460,7 @@
     "binary": "libregfi1t64",
     "desc": "Utility to analysis for Windows NT-based registry (shared library) RegLookup is a system to direct analysis of Windows NT-based registry files providing command line tools, a C API, and a Python module for accessing registry data structures. The project has a focus on providing tools for digital forensics investigations (though is useful for many purposes), and includes algorithms for retrieving deleted data structures from registry hives. Currently the program allows one to read an entire registry and output it in a (mostly) standardized, quoted format. It also provides features for filtering",
     "install": "libregfi1t64",
-    "size": "94 KB"
+    "size": "98 KB"
    },
    {
     "binary": "python3-pyregfi",
@@ -1478,7 +1478,7 @@
     "binary": "reglookup-doc",
     "desc": "Developer documentation for libregfi and python-pyregfi RegLookup is a system to direct analysis of Windows NT-based registry files providing command line tools, a C API, and a Python module for accessing registry data structures. The project has a focus on providing tools for digital forensics investigations (though is useful for many purposes), and includes algorithms for retrieving deleted data structures from registry hives. Currently the program allows one to read an entire registry and output it in a (mostly) standardized, quoted format. It also provides features for filtering of results",
     "install": "reglookup-doc",
-    "size": "3.13 MB"
+    "size": "3.20 MB"
    }
   ],
   "attack_category": "Forensics"
@@ -1610,19 +1610,19 @@
     "binary": "libtsk-dev",
     "desc": "Library for forensics analysis (development files) The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesystems jou",
     "install": "libtsk-dev",
-    "size": "2.71 MB"
+    "size": "2.77 MB"
    },
    {
     "binary": "libtsk23",
     "desc": "Library for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine files",
     "install": "libtsk23",
-    "size": "1.05 MB"
+    "size": "1.08 MB"
    },
    {
     "binary": "sleuthkit",
     "desc": "Tools for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesys",
     "install": "sleuthkit",
-    "size": "1.09 MB"
+    "size": "1.10 MB"
    }
   ],
   "attack_category": "Forensics"
@@ -1649,19 +1649,19 @@
     "binary": "libtsk-dev",
     "desc": "Library for forensics analysis (development files) The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesystems jou",
     "install": "libtsk-dev",
-    "size": "2.71 MB"
+    "size": "2.77 MB"
    },
    {
     "binary": "libtsk23",
     "desc": "Library for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine files",
     "install": "libtsk23",
-    "size": "1.05 MB"
+    "size": "1.08 MB"
    },
    {
     "binary": "sleuthkit",
     "desc": "Tools for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesys",
     "install": "sleuthkit",
-    "size": "1.09 MB"
+    "size": "1.10 MB"
    }
   ],
   "attack_category": "Forensics"
@@ -1688,19 +1688,19 @@
     "binary": "libtsk-dev",
     "desc": "Library for forensics analysis (development files) The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesystems jou",
     "install": "libtsk-dev",
-    "size": "2.71 MB"
+    "size": "2.77 MB"
    },
    {
     "binary": "libtsk23",
     "desc": "Library for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine files",
     "install": "libtsk23",
-    "size": "1.05 MB"
+    "size": "1.08 MB"
    },
    {
     "binary": "sleuthkit",
     "desc": "Tools for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesys",
     "install": "sleuthkit",
-    "size": "1.09 MB"
+    "size": "1.10 MB"
    }
   ],
   "attack_category": "Forensics"
@@ -1742,13 +1742,13 @@
     "binary": "steghide",
     "desc": "Steganography hiding tool Steghide is steganography program which hides bits of a data file in some of the least significant bits of another file in such a way that the existence of the data file is not visible and cannot be proven. Steghide is designed to be portable and configurable and features hiding data in bmp, jpeg, wav and au files, blowfish encryption, MD5 hashing of passphrases to blowfish keys, and pseudo-random distribution of hidden bits in the container data.",
     "install": "steghide",
-    "size": "525 KB"
+    "size": "561 KB"
    },
    {
     "binary": "steghide-doc",
     "desc": "Steganography hiding tool - documentation files Steghide is steganography program which hides bits of a data file in some of the least significant bits of another file in such a way that the existence of the data file is not visible and cannot be proven. Steghide is designed to be portable and configurable and features hiding data in bmp, jpeg, wav and au files, blowfish encryption, MD5 hashing of passphrases to blowfish keys, and pseudo-random distribution of hidden bits in the container data.",
     "install": "steghide-doc",
-    "size": "7.71 MB"
+    "size": "7.97 MB"
    }
   ],
   "attack_category": "Defense Evasion"
@@ -1763,7 +1763,7 @@
     "binary": "stegosuite",
     "desc": "Steganography tool to hide information in image files Stegosuite is a graphical steganography tool to easily hide information in image files. It allows the embedding of text messages and multiple files of any type. In addition, the embedded data is encrypted using AES. Currently supported file types are BMP, GIF, JPG and PNG. Stegosuite is written in Java and utilizes the SWT toolkit for its interface. Steganography tool to hide information in image files",
     "install": "stegosuite",
-    "size": "279 KB"
+    "size": "296 KB"
    }
   ],
   "attack_category": "Defense Evasion"
@@ -1814,13 +1814,13 @@
     "binary": "qphotorec",
     "desc": "Graphical interface for the PhotoRec file recovery tool QPhotoRec is a Qt-based graphical user interface for PhotoRec, the file data recovery software designed to recover lost files from digital camera memory, hard disks and other media. It provides the same recovery capabilities as the command line PhotoRec tool in a point-and-click interface.",
     "install": "qphotorec",
-    "size": "896 KB"
+    "size": "897 KB"
    },
    {
     "binary": "testdisk",
     "desc": "Partition scanner and disk recovery tool TestDisk checks the partition and boot sectors of your disks. It is very useful in forensics, recovering lost partitions. It works with : The companion file recovery tool PhotoRec is shipped in the photorec package, and its graphical interface in the qphotorec package.",
     "install": "testdisk",
-    "size": "528 KB"
+    "size": "529 KB"
    }
   ],
   "attack_category": "Forensics"
@@ -1847,19 +1847,19 @@
     "binary": "libtsk-dev",
     "desc": "Library for forensics analysis (development files) The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesystems jou",
     "install": "libtsk-dev",
-    "size": "2.71 MB"
+    "size": "2.77 MB"
    },
    {
     "binary": "libtsk23",
     "desc": "Library for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine files",
     "install": "libtsk23",
-    "size": "1.05 MB"
+    "size": "1.08 MB"
    },
    {
     "binary": "sleuthkit",
     "desc": "Tools for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesys",
     "install": "sleuthkit",
-    "size": "1.09 MB"
+    "size": "1.10 MB"
    }
   ],
   "attack_category": "Forensics"
@@ -1886,19 +1886,19 @@
     "binary": "libtsk-dev",
     "desc": "Library for forensics analysis (development files) The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesystems jou",
     "install": "libtsk-dev",
-    "size": "2.71 MB"
+    "size": "2.77 MB"
    },
    {
     "binary": "libtsk23",
     "desc": "Library for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine files",
     "install": "libtsk23",
-    "size": "1.05 MB"
+    "size": "1.08 MB"
    },
    {
     "binary": "sleuthkit",
     "desc": "Tools for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesys",
     "install": "sleuthkit",
-    "size": "1.09 MB"
+    "size": "1.10 MB"
    }
   ],
   "attack_category": "Forensics"
@@ -1925,19 +1925,19 @@
     "binary": "libtsk-dev",
     "desc": "Library for forensics analysis (development files) The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesystems jou",
     "install": "libtsk-dev",
-    "size": "2.71 MB"
+    "size": "2.77 MB"
    },
    {
     "binary": "libtsk23",
     "desc": "Library for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine files",
     "install": "libtsk23",
-    "size": "1.05 MB"
+    "size": "1.08 MB"
    },
    {
     "binary": "sleuthkit",
     "desc": "Tools for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesys",
     "install": "sleuthkit",
-    "size": "1.09 MB"
+    "size": "1.10 MB"
    }
   ],
   "attack_category": "Forensics"
@@ -1964,19 +1964,19 @@
     "binary": "libtsk-dev",
     "desc": "Library for forensics analysis (development files) The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesystems jou",
     "install": "libtsk-dev",
-    "size": "2.71 MB"
+    "size": "2.77 MB"
    },
    {
     "binary": "libtsk23",
     "desc": "Library for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine files",
     "install": "libtsk23",
-    "size": "1.05 MB"
+    "size": "1.08 MB"
    },
    {
     "binary": "sleuthkit",
     "desc": "Tools for forensics analysis on volume and filesystem data The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. The filesystem tools allow you to examine filesystems of a suspect computer in a non-intrusive fashion. Because the tools do not rely on the operating system to process the filesystems, deleted and hidden content is shown. The volume system (media management) tools allow you to examine the layout of disks and other media. You can also recover deleted files, get information stored in slack spaces, examine filesys",
     "install": "sleuthkit",
-    "size": "1.09 MB"
+    "size": "1.10 MB"
    }
   ],
   "attack_category": "Forensics"
@@ -2072,25 +2072,25 @@
     "binary": "libyara-dev",
     "desc": "YARA development libraries and headers YARA is a tool aimed at helping malware researchers to identify and classify malware samples. With YARA, it is possible to create descriptions of malware families based on textual or binary patterns contained in samples of those families. Each description consists of a set of strings and a Boolean expression which determines its logic. Complex and powerful rules can be created by using binary strings with wild-cards, case-insensitive text strings, special operators, regular expressions and many other features.",
     "install": "libyara-dev",
-    "size": "1.31 MB"
+    "size": "1.34 MB"
    },
    {
     "binary": "libyara10",
     "desc": "YARA shared library YARA is a tool aimed at helping malware researchers to identify and classify malware samples. With YARA, it is possible to create descriptions of malware families based on textual or binary patterns contained in samples of those families. Each description consists of a set of strings and a Boolean expression which determines its logic. Complex and powerful rules can be created by using binary strings with wild-cards, case-insensitive text strings, special operators, regular expressions and many other features.",
     "install": "libyara10",
-    "size": "603 KB"
+    "size": "627 KB"
    },
    {
     "binary": "yara",
     "desc": "Pattern matching swiss knife for malware researchers YARA is a tool aimed at helping malware researchers to identify and classify malware samples. With YARA, it is possible to create descriptions of malware families based on textual or binary patterns contained in samples of those families. Each description consists of a set of strings and a Boolean expression which determines its logic. Complex and powerful rules can be created by using binary strings with wild-cards, case-insensitive text strings, special operators, regular expressions and many other features.",
     "install": "yara",
-    "size": "637 KB"
+    "size": "665 KB"
    },
    {
     "binary": "yara-doc",
     "desc": "HTML documentation for YARA YARA is a tool aimed at helping malware researchers to identify and classify malware samples. With YARA, it is possible to create descriptions of malware families based on textual or binary patterns contained in samples of those families. Each description consists of a set of strings and a Boolean expression which determines its logic. Complex and powerful rules can be created by using binary strings with wild-cards, case-insensitive text strings, special operators, regular expressions and many other features.",
     "install": "yara-doc",
-    "size": "1.39 MB"
+    "size": "1.40 MB"
    }
   ],
   "attack_category": "Forensics"

@@ -9,7 +9,7 @@
     "binary": "amass",
     "desc": "In-depth DNS Enumeration and Network Mapping This package contains a tool to help information security professionals perform network mapping of attack surfaces and perform external asset discovery using open source information gathering and active reconnaissance techniques. Information Gathering Techniques Used: - DNS: Basic enumeration, Brute forcing (upon request), Reverse DNS sweeping, Subdomain name alterations/permutations, Zone transfers (upon request) - Scraping: Ask, Baidu, Bing, DNSDumpster, DNSTable, Dogpile, Exalead, Google, HackerOne, IPv4Info, Netcraft, PTRArchive, Riddler, SiteDo",
     "install": "amass",
-    "size": "50.57 MB"
+    "size": "49.98 MB"
    }
   ],
   "attack_category": "Discovery"
@@ -24,7 +24,7 @@
     "binary": "assetfinder",
     "desc": "Find domains and subdomains related to a given domain assetfinder is a command-line tool designed to find domains and subdomains associated with a specific domain. The main objective of the tool is to help security researchers and IT professionals discover and understand how the domains and sub-domains of a given organization are distributed, trying to find possible security flaws and vulnerabilities.",
     "install": "assetfinder",
-    "size": "5.96 MB"
+    "size": "6.45 MB"
    }
   ],
   "attack_category": "Reconnaissance"
@@ -39,7 +39,7 @@
     "binary": "caido-cli",
     "desc": "Security auditing toolkit (CLI) This package contains caido CLI, a security auditing toolkit. root@kali:~# caido-cli -h A lightweight web security auditing toolkit Usage: caido-cli [OPTIONS] Options: -l, --listen <ADDR:PORT> Listening address --invisible Enable invisible mode for all listeners --no-sync Disable sync with sync server --proxy-listen <ADDR:PORT> Proxy listening addresses --ui-listen <ADDR:PORT> UI listening addresses --ui-domain <UI_DOMAIN> Allowed domains for UI --no-open Do not open the UI a browser tab --debug Record and display debug logs --reset-cache Reset the instance cach",
     "install": "caido-cli",
-    "size": "118.41 MB"
+    "size": "127.44 MB"
    }
   ],
   "attack_category": "Reconnaissance"
@@ -47,14 +47,14 @@
  "caido": {
   "tool": "caido",
   "title": "caido",
-  "description": "Security auditing toolkit (desktop) This package contains caido desktop, a security auditing toolkit. Updated on: 2026-Aug-25",
+  "description": "Security auditing toolkit (desktop) This package contains caido desktop, a security auditing toolkit. Updated on: 2026-Dec-01",
   "usage": [],
   "packages": [
    {
     "binary": "caido",
-    "desc": "Security auditing toolkit (desktop) This package contains caido desktop, a security auditing toolkit. Updated on: 2026-Aug-25",
+    "desc": "Security auditing toolkit (desktop) This package contains caido desktop, a security auditing toolkit. Updated on: 2026-Dec-01",
     "install": "caido",
-    "size": "468.86 MB"
+    "size": "516.66 MB"
    }
   ],
   "attack_category": "Reconnaissance"
@@ -183,7 +183,7 @@
     "binary": "dnsrecon",
     "desc": "Powerful DNS enumeration script DNSRecon is a Python script that provides the ability to perform: DNS Enumeration and Scanning Tool",
     "install": "dnsrecon",
-    "size": "1.51 MB"
+    "size": "1.52 MB"
    }
   ],
   "attack_category": "Reconnaissance"
@@ -327,14 +327,14 @@
  "findomain": {
   "tool": "findomain",
   "title": "findomain",
-  "description": "Fastest and most complete solution for domain recognition Findomain is fastest and most complete solution for domain recognition. It supports screenshoting, port scanning, HTTP checks, data imports from other tools, subdomain monitoring, alerts via Discord, Slack & Telegram, multiple API Keys for sourcing and much more. root@kali:~# findomain -h The fastest and cross-platform subdomain enumerator, do not waste your time. Usage: findomain [OPTIONS] Options: -t, --target <TARGET> Target host -r, --resolved Show/write only resolved subdomains -i, --ip Show/write the ip address of resolved subdoma",
+  "description": "Fastest and most complete solution for domain recognition Findomain is fastest and most complete solution for domain recognition. It supports screenshoting, port scanning, HTTP checks, data imports from other tools, subdomain monitoring, alerts via Discord, Slack & Telegram, multiple API Keys for sourcing and much more. The fastest and cross-platform subdomain enumerator",
   "usage": [],
   "packages": [
    {
     "binary": "findomain",
-    "desc": "Fastest and most complete solution for domain recognition Findomain is fastest and most complete solution for domain recognition. It supports screenshoting, port scanning, HTTP checks, data imports from other tools, subdomain monitoring, alerts via Discord, Slack & Telegram, multiple API Keys for sourcing and much more. root@kali:~# findomain -h The fastest and cross-platform subdomain enumerator, do not waste your time. Usage: findomain [OPTIONS] Options: -t, --target <TARGET> Target host -r, --resolved Show/write only resolved subdomains -i, --ip Show/write the ip address of resolved subdoma",
+    "desc": "Fastest and most complete solution for domain recognition Findomain is fastest and most complete solution for domain recognition. It supports screenshoting, port scanning, HTTP checks, data imports from other tools, subdomain monitoring, alerts via Discord, Slack & Telegram, multiple API Keys for sourcing and much more. The fastest and cross-platform subdomain enumerator",
     "install": "findomain",
-    "size": "18.61 MB"
+    "size": "23.58 MB"
    }
   ],
   "attack_category": "Reconnaissance"
@@ -423,7 +423,7 @@
     "binary": "maltego",
     "desc": "Open source intelligence and forensics application Maltego is an open source intelligence and forensics application. It will offer you timous mining and gathering of information as well as the representation of this information in a easy to understand format. This package replaces previous packages matlegoce and casefile.",
     "install": "maltego",
-    "size": "301.19 MB"
+    "size": "302.16 MB"
    }
   ],
   "attack_category": "Services and Other Tools"
@@ -615,7 +615,7 @@
     "binary": "subfinder",
     "desc": "Subdomain discovery tool This package contains a subdomain discovery tool that discovers valid subdomains for websites by using passive online sources. It has a simple modular architecture and is optimized for speed. subfinder is built for doing one thing only - passive subdomain enumeration, and it does that very well. root@kali:~# subfinder -h Subfinder is a subdomain discovery tool that discovers subdomains for websites by using passive online sources. Usage: subfinder [flags] Flags: INPUT: -d, -domain string[] domains to find subdomains for -dL, -list string file containing list of domains",
     "install": "subfinder",
-    "size": "28.46 MB"
+    "size": "29.49 MB"
    }
   ],
   "attack_category": "Reconnaissance"
@@ -667,14 +667,14 @@
  "tookie-osint": {
   "tool": "tookie-osint",
   "title": "tookie-osint",
-  "description": "OSINT information gathering tool for finding social media accounts Tookie-osint has a simple-to-use UI and is really straightforward. The main idea of Tookie-osint is to discover usernames that are requested from an input. Tookie-osint is similar to the tool called Sherlock. It discovers all the user accounts across different websites and Tookie-osint is successful at this task almost 80% of the time. root@kali:~# tookie-osint -h usage: tookie-osint [-h] (-u USER | -U USERFILE) [-t THREADS] [-d] [-sk] [-p PROXY] [-W] [-o {txt,csv,json}] [-D DELAY] [-a] [-H] Username OSINT scanner options: -h, ",
+  "description": "OSINT information gathering tool for finding social media accounts Tookie-osint has a simple-to-use UI and is really straightforward. The main idea of Tookie-osint is to discover usernames that are requested from an input. Tookie-osint is similar to the tool called Sherlock. It discovers all the user accounts across different websites and Tookie-osint is successful at this task almost 80% of the time. root@kali:~# tookie-osint -h usage: tookie-osint [-h] (-u USER | -U USERFILE) [-t THREADS] [-d] [-sk] [-wh WEBHOOK] [-sr] [-p PROXY] [-tr] [-W] [-WU] [-sC] [-o {txt,csv,json}] [-D DELAY] [-a] [-H",
   "usage": [],
   "packages": [
    {
     "binary": "tookie-osint",
-    "desc": "OSINT information gathering tool for finding social media accounts Tookie-osint has a simple-to-use UI and is really straightforward. The main idea of Tookie-osint is to discover usernames that are requested from an input. Tookie-osint is similar to the tool called Sherlock. It discovers all the user accounts across different websites and Tookie-osint is successful at this task almost 80% of the time. root@kali:~# tookie-osint -h usage: tookie-osint [-h] (-u USER | -U USERFILE) [-t THREADS] [-d] [-sk] [-p PROXY] [-W] [-o {txt,csv,json}] [-D DELAY] [-a] [-H] Username OSINT scanner options: -h, ",
+    "desc": "OSINT information gathering tool for finding social media accounts Tookie-osint has a simple-to-use UI and is really straightforward. The main idea of Tookie-osint is to discover usernames that are requested from an input. Tookie-osint is similar to the tool called Sherlock. It discovers all the user accounts across different websites and Tookie-osint is successful at this task almost 80% of the time. root@kali:~# tookie-osint -h usage: tookie-osint [-h] (-u USER | -U USERFILE) [-t THREADS] [-d] [-sk] [-wh WEBHOOK] [-sr] [-p PROXY] [-tr] [-W] [-WU] [-sC] [-o {txt,csv,json}] [-D DELAY] [-a] [-H",
     "install": "tookie-osint",
-    "size": "1.12 MB"
+    "size": "1.15 MB"
    }
   ],
   "attack_category": "Reconnaissance"
@@ -755,14 +755,14 @@
  "wpprobe": {
   "tool": "wpprobe",
   "title": "wpprobe",
-  "description": "Fast WordPress plugin enumeration tool A fast WordPress plugin scanner that detects installed plugins via REST API enumeration and maps them to known vulnerabilities. Over 3000 plugins detectable without brute-force, thousands more with it. root@kali:~# wpprobe -h __ __ ___ ___ _ / / /\\ \\ \\/ _ \\/ _ \\_ __ ___ | |__ ___ \\ \\/ \\/ / /_)/ /_)/ '__/ _ \\| '_ \\ / _ \\ \\ /\\ / ___/ ___/| | | (_) | |_) | __/ \\/ \\/\\/ \\/ |_| \\___/|_.__/ \\___| dev [kali] Stealthy WordPress Plugin Scanner - By @Chocapikk 20:14:41 [WARNING] Vulnerability database not found. Run: wpprobe update-db WPProbe is a high-speed WordPre",
+  "description": "Fast WordPress plugin enumeration tool A fast WordPress plugin scanner that detects installed plugins via REST API enumeration and maps them to known vulnerabilities. Over 3000 plugins detectable without brute-force, thousands more with it. root@kali:~# wpprobe -h __ __ ___ ___ _ / / /\\ \\ \\/ _ \\/ _ \\_ __ ___ | |__ ___ \\ \\/ \\/ / /_)/ /_)/ '__/ _ \\| '_ \\ / _ \\ \\ /\\ / ___/ ___/| | | (_) | |_) | __/ \\/ \\/\\/ \\/ |_| \\___/|_.__/ \\___| dev [kali] Stealthy WordPress Plugin Scanner - By @Chocapikk 07:01:39 [WARNING] Vulnerability database not found. Run: wpprobe update-db WPProbe is a high-speed WordPre",
   "usage": [],
   "packages": [
    {
     "binary": "wpprobe",
-    "desc": "Fast WordPress plugin enumeration tool A fast WordPress plugin scanner that detects installed plugins via REST API enumeration and maps them to known vulnerabilities. Over 3000 plugins detectable without brute-force, thousands more with it. root@kali:~# wpprobe -h __ __ ___ ___ _ / / /\\ \\ \\/ _ \\/ _ \\_ __ ___ | |__ ___ \\ \\/ \\/ / /_)/ /_)/ '__/ _ \\| '_ \\ / _ \\ \\ /\\ / ___/ ___/| | | (_) | |_) | __/ \\/ \\/\\/ \\/ |_| \\___/|_.__/ \\___| dev [kali] Stealthy WordPress Plugin Scanner - By @Chocapikk 20:14:41 [WARNING] Vulnerability database not found. Run: wpprobe update-db WPProbe is a high-speed WordPre",
+    "desc": "Fast WordPress plugin enumeration tool A fast WordPress plugin scanner that detects installed plugins via REST API enumeration and maps them to known vulnerabilities. Over 3000 plugins detectable without brute-force, thousands more with it. root@kali:~# wpprobe -h __ __ ___ ___ _ / / /\\ \\ \\/ _ \\/ _ \\_ __ ___ | |__ ___ \\ \\/ \\/ / /_)/ /_)/ '__/ _ \\| '_ \\ / _ \\ \\ /\\ / ___/ ___/| | | (_) | |_) | __/ \\/ \\/\\/ \\/ |_| \\___/|_.__/ \\___| dev [kali] Stealthy WordPress Plugin Scanner - By @Chocapikk 07:01:39 [WARNING] Vulnerability database not found. Run: wpprobe update-db WPProbe is a high-speed WordPre",
     "install": "wpprobe",
-    "size": "14.43 MB"
+    "size": "15.08 MB"
    }
   ],
   "attack_category": "Reconnaissance"

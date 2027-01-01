@@ -74,7 +74,7 @@
     "binary": "burpsuite",
     "desc": "Platform for security testing of web applications Burp Suite is an integrated platform for performing security testing of web applications. Its various tools work seamlessly together to support the entire testing process, from initial mapping and analysis of an application’s attack surface, through to finding and exploiting security vulnerabilities. Burp gives you full control, letting you combine advanced manual techniques with state-of-the-art automation, to make your work faster, more effective, and more fun.",
     "install": "burpsuite",
-    "size": "344.68 MB"
+    "size": "365.49 MB"
    }
   ],
   "attack_category": "Reconnaissance"
@@ -202,7 +202,7 @@
     "binary": "dirsearch",
     "desc": "Web path scanner This package contains is a command-line tool designed to brute force directories and files in webservers. As a feature-rich tool, dirsearch gives users the opportunity to perform a complex web content discovering, with many vectors for the wordlist, high accuracy, impressive performance, advanced connection/request settings, modern brute-force techniques and nice output.",
     "install": "dirsearch",
-    "size": "447 KB"
+    "size": "540 KB"
    }
   ],
   "attack_category": "Reconnaissance"
@@ -217,7 +217,7 @@
     "binary": "feroxbuster",
     "desc": "Fast, simple, recursive content discovery tool written in Rust feroxbuster is a tool designed to perform Forced Browsing. Forced browsing is an attack where the aim is to enumerate and access resources that are not referenced by the web application, but are still accessible by an attacker. feroxbuster uses brute force combined with a wordlist to search for unlinked content in target directories. These resources may store sensitive information about web applications and operational systems, such as source code, credentials, internal network addressing, etc… This attack is also known as Predicta",
     "install": "feroxbuster",
-    "size": "12.27 MB"
+    "size": "10.75 MB"
    }
   ],
   "attack_category": "Reconnaissance"
@@ -232,7 +232,7 @@
     "binary": "ffuf",
     "desc": "Fast web fuzzer written in Go (program) ffuf is a fast web fuzzer written in Go that allows typical directory discovery, virtual host discovery (without DNS records) and GET and POST parameter fuzzing. This program is useful for pentesters, ethical hackers and forensics experts. It also can be used for security tests.",
     "install": "ffuf",
-    "size": "9.48 MB"
+    "size": "10.19 MB"
    }
   ],
   "attack_category": "Reconnaissance"
@@ -284,12 +284,12 @@
  "jsql": {
   "tool": "jsql",
   "title": "jsql",
-  "description": "Java tool for automatic database injection jSQL Injection is a lightweight application used to find database information from a distant server. jSQL is free, open source and cross-platform (Windows, Linux, Mac OS X, Solaris). root@kali:~# jsql -h 2026-09-29 18:21:33,568 ERROR [main] jsql.MainApp (MainApp.java:30) - Headless runtime not supported, use default Java runtime instead jsql-injection root@kali:~# jsql-injection -h 2026-09-29 18:21:35,196 ERROR [main] jsql.MainApp (MainApp.java:30) - Headless runtime not supported, use default Java runtime instead Updated on: 2026-Sep-30",
+  "description": "Java tool for automatic database injection jSQL Injection is a lightweight application used to find database information from a distant server. jSQL is free, open source and cross-platform (Windows, Linux, Mac OS X, Solaris). root@kali:~# jsql -h 2026-12-11 05:07:30,583 ERROR [main] jsql.MainApp (MainApp.java:30) - Headless runtime not supported, use default Java runtime instead jsql-injection root@kali:~# jsql-injection -h 2026-12-11 05:07:32,278 ERROR [main] jsql.MainApp (MainApp.java:30) - Headless runtime not supported, use default Java runtime instead Updated on: 2026-Dec-11",
   "usage": [],
   "packages": [
    {
     "binary": "jsql-injection",
-    "desc": "Java tool for automatic database injection jSQL Injection is a lightweight application used to find database information from a distant server. jSQL is free, open source and cross-platform (Windows, Linux, Mac OS X, Solaris). root@kali:~# jsql -h 2026-09-29 18:21:33,568 ERROR [main] jsql.MainApp (MainApp.java:30) - Headless runtime not supported, use default Java runtime instead jsql-injection root@kali:~# jsql-injection -h 2026-09-29 18:21:35,196 ERROR [main] jsql.MainApp (MainApp.java:30) - Headless runtime not supported, use default Java runtime instead Updated on: 2026-Sep-30",
+    "desc": "Java tool for automatic database injection jSQL Injection is a lightweight application used to find database information from a distant server. jSQL is free, open source and cross-platform (Windows, Linux, Mac OS X, Solaris). root@kali:~# jsql -h 2026-12-11 05:07:30,583 ERROR [main] jsql.MainApp (MainApp.java:30) - Headless runtime not supported, use default Java runtime instead jsql-injection root@kali:~# jsql-injection -h 2026-12-11 05:07:32,278 ERROR [main] jsql.MainApp (MainApp.java:30) - Headless runtime not supported, use default Java runtime instead Updated on: 2026-Dec-11",
     "install": "jsql-injection",
     "size": "12.51 MB"
    }
@@ -404,7 +404,7 @@
     "binary": "sqlmap",
     "desc": "Automatic SQL injection tool sqlmap goal is to detect and take advantage of SQL injection vulnerabilities in web applications. Once it detects one or more SQL injections on the target host, the user can choose among a variety of options to perform an extensive back-end database management system fingerprint, retrieve DBMS session user and database, enumerate users, password hashes, privileges, databases, dump entire or user’s specific DBMS tables/columns, run his own SQL statement, read specific files on the file system and more. Automatic SQL injection tool",
     "install": "sqlmap",
-    "size": "13.00 MB"
+    "size": "13.08 MB"
    }
   ],
   "attack_category": "Initial Access"
@@ -412,7 +412,7 @@
  "sqlninja": {
   "tool": "sqlninja",
   "title": "sqlninja",
-  "description": "SQL server injection and takeover tool Fancy going from a SQL Injection on Microsoft SQL Server to a full GUI access on the DB? Take a few new SQL Injection tricks, add a couple of remote shots in the registry to disable Data Execution Prevention, mix with a little Perl that automatically generates a debug script, put all this in a shaker with a Metasploit wrapper, shake well and you have just one of the attack modules of sqlninja! root@kali:~# sqlninja --help /usr/bin/sqlninja version [unknown] calling Getopt::Std::getopts (version 1.14 [paranoid]), running under Perl version 5.42.3. Usage: s",
+  "description": "SQL server injection and takeover tool Fancy going from a SQL Injection on Microsoft SQL Server to a full GUI access on the DB? Take a few new SQL Injection tricks, add a couple of remote shots in the registry to disable Data Execution Prevention, mix with a little Perl that automatically generates a debug script, put all this in a shaker with a Metasploit wrapper, shake well and you have just one of the attack modules of sqlninja! root@kali:~# sqlninja --help /usr/bin/sqlninja version [unknown] calling Getopt::Std::getopts (version 1.15 [paranoid]), running under Perl version 5.44.0. Usage: s",
   "usage": [
    {
     "binary": "sqlninja",
@@ -431,7 +431,7 @@
   "packages": [
    {
     "binary": "sqlninja",
-    "desc": "SQL server injection and takeover tool Fancy going from a SQL Injection on Microsoft SQL Server to a full GUI access on the DB? Take a few new SQL Injection tricks, add a couple of remote shots in the registry to disable Data Execution Prevention, mix with a little Perl that automatically generates a debug script, put all this in a shaker with a Metasploit wrapper, shake well and you have just one of the attack modules of sqlninja! root@kali:~# sqlninja --help /usr/bin/sqlninja version [unknown] calling Getopt::Std::getopts (version 1.14 [paranoid]), running under Perl version 5.42.3. Usage: s",
+    "desc": "SQL server injection and takeover tool Fancy going from a SQL Injection on Microsoft SQL Server to a full GUI access on the DB? Take a few new SQL Injection tricks, add a couple of remote shots in the registry to disable Data Execution Prevention, mix with a little Perl that automatically generates a debug script, put all this in a shaker with a Metasploit wrapper, shake well and you have just one of the attack modules of sqlninja! root@kali:~# sqlninja --help /usr/bin/sqlninja version [unknown] calling Getopt::Std::getopts (version 1.15 [paranoid]), running under Perl version 5.44.0. Usage: s",
     "install": "sqlninja",
     "size": "1.00 MB"
    }
@@ -625,7 +625,7 @@
     "binary": "wpscan",
     "desc": "Black box WordPress vulnerability scanner WPScan scans remote WordPress installations to find security issues. WordPress Security Scanner",
     "install": "wpscan",
-    "size": "695 KB"
+    "size": "697 KB"
    }
   ],
   "attack_category": "Reconnaissance"
@@ -655,7 +655,7 @@
     "binary": "zaproxy",
     "desc": "Testing tool for finding vulnerabilities in web applications The OWASP Zed Attack Proxy (ZAP) is an easy to use integrated penetration testing tool for finding vulnerabilities in web applications. It is designed to be used by people with a wide range of security experience and as such is ideal for developers and functional testers who are new to penetration testing as well as being a useful addition to an experienced pen testers toolbox.",
     "install": "zaproxy",
-    "size": "266.90 MB"
+    "size": "275.42 MB"
    }
   ],
   "attack_category": "Reconnaissance"

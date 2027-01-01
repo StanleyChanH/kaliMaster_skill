@@ -247,7 +247,7 @@
 | `cisco-torch` | Cisco device scanner The main feature that makes cisco-torch different from similar tools is the extensive use of forking to launch multiple scanning processes  | `sudo apt install cisco-torch` |
 | `copy-router-config.pl` | Copies Cisco configs via SNMP This package copies configuration files from Cisco devices running SNMP. | `sudo apt install copy-router-config` |
 | `darkstat` | Network traffic analyzer It is a packet sniffer which runs as a background process and serves its statistics to a web browser: It is known to be smaller (in ter | `sudo apt install darkstat` |
-| `dhcpig` | DHCP exhaustion script using scapy network library DHCPig initiates an advanced DHCP exhaustion attack. | `sudo apt install dhcpig` |
+| `dhcpig` | DHCP exhaustion and network-hardening validation tool DHCPig checks whether a network is hardened against DHCP pool exhaustion, forced lease release and gratuit | `sudo apt install dhcpig` |
 | `dnschef` | DNS proxy for penetration testers DNSChef is a highly configurable DNS proxy for Penetration Testers and Malware Analysts. | `sudo apt install dnschef` |
 | `driftnet` | Picks out and displays images from network traffic Inspired by EtherPEG, Driftnet is a program which listens to network traffic and picks out images from TCP st | `sudo apt install driftnet` |
 | `dsniff` | Various tools to sniff network traffic for cleartext insecurities | `sudo apt install dsniff` |
@@ -422,7 +422,7 @@
 | `grokevt-ripdll` | Scripts for reading Microsoft Windows event log files GrokEVT is a collection of scripts built for reading Microsoft Windows NT/2000/XP/2003 event log files. | `sudo apt install grokevt` |
 | `guymager` | Forensic imaging tool based on Qt The forensic imager contained in this package, guymager, was designed to support different image file formats, to be most user | `sudo apt install guymager` |
 | `hashdeep` | Recursively compute hashsums or piecewise hashings hashdeep is a set of tools to compute MD5, SHA1, SHA256, tiger and whirlpool hashsums of arbitrary number of  | `sudo apt install hashdeep` |
-| `hexwalk` | Hex analyzer, editor and viewer HexWalk is an Hex editor, viewer, analyzer based on opensource projects like qhexedit2, binwalk and QT It is cross platform and  | `sudo apt install hexwalk` |
+| `hexwalk` | Hex editor, viewer and binary analyzer HexWalk is a Qt-based hex editor, viewer and binary analyzer aimed at reverse engineering and firmware analysis. | `sudo apt install hexwalk` |
 | `hfind` | Java Bindings for SleuthKit The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. | `sudo apt install libsleuthkit-java` |
 | `icat` | Java Bindings for SleuthKit The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. | `sudo apt install libsleuthkit-java` |
 | `ifind` | Java Bindings for SleuthKit The Sleuth Kit, also known as TSK, is a collection of UNIX-based command line file and volume system forensic analysis tools. | `sudo apt install libsleuthkit-java` |

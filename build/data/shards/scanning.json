@@ -141,7 +141,7 @@
     "binary": "legion",
     "desc": "Semi-automated network penetration testing tool This package contains an open source, easy-to-use, super-extensible and semi-automated network penetration testing tool that aids in discovery, reconnaissance and exploitation of information systems. Legion is a fork of SECFORCE’s Sparta.",
     "install": "legion",
-    "size": "7.51 MB"
+    "size": "7.74 MB"
    }
   ],
   "attack_category": "Reconnaissance"
@@ -223,14 +223,14 @@
  "mxcheck": {
   "tool": "mxcheck",
   "title": "mxcheck",
-  "description": "Info and security scanner for e-mail servers mxcheck is an info scanner for e-mail servers, checking: - DNS records: A, MX, PTR, SPF, MTA-STS, DKIM, DMARC - AS Number and AS Country - The support of StartTLS and the certificate - Open ports: 25, 465, 587 - If the service is listed by blacklists - If it leaks information by server string and VRFY command - If the server is an open relay Installed size: 6.79 MB How to install: sudo apt install mxcheck",
+  "description": "Info and security scanner for e-mail servers mxcheck is an info scanner for e-mail servers, checking: - DNS records: A, MX, PTR, SPF, MTA-STS, DKIM, DMARC - AS Number and AS Country - The support of StartTLS and the certificate - Open ports: 25, 465, 587 - If the service is listed by blacklists - If it leaks information by server string and VRFY command - If the server is an open relay Installed size: 7.28 MB How to install: sudo apt install mxcheck",
   "usage": [],
   "packages": [
    {
     "binary": "mxcheck",
-    "desc": "Info and security scanner for e-mail servers mxcheck is an info scanner for e-mail servers, checking: - DNS records: A, MX, PTR, SPF, MTA-STS, DKIM, DMARC - AS Number and AS Country - The support of StartTLS and the certificate - Open ports: 25, 465, 587 - If the service is listed by blacklists - If it leaks information by server string and VRFY command - If the server is an open relay Installed size: 6.79 MB How to install: sudo apt install mxcheck",
+    "desc": "Info and security scanner for e-mail servers mxcheck is an info scanner for e-mail servers, checking: - DNS records: A, MX, PTR, SPF, MTA-STS, DKIM, DMARC - AS Number and AS Country - The support of StartTLS and the certificate - Open ports: 25, 465, 587 - If the service is listed by blacklists - If it leaks information by server string and VRFY command - If the server is an open relay Installed size: 7.28 MB How to install: sudo apt install mxcheck",
     "install": "mxcheck",
-    "size": "6.79 MB"
+    "size": "7.28 MB"
    }
   ],
   "attack_category": "Discovery"
@@ -313,19 +313,19 @@
     "binary": "ncat",
     "desc": "NMAP netcat reimplementation ncat is a reimplementation of Netcat by the NMAP project, providing most of the features present in the original implementations, along with some new features such as IPv6 and SSL support. Port scanning support has been removed. Concatenate and redirect sockets",
     "install": "ncat",
-    "size": "807 KB"
+    "size": "821 KB"
    },
    {
     "binary": "ndiff",
     "desc": "The Network Mapper - result compare utility Ndiff is a tool to aid in the comparison of Nmap scans. It takes two Nmap XML output files and prints the differences between them them: hosts coming up and down, ports becoming open or closed, and things like that. It can produce output in human-readable text or machine-readable XML formats.",
     "install": "ndiff",
-    "size": "432 KB"
+    "size": "433 KB"
    },
    {
     "binary": "nmap",
     "desc": "The Network Mapper Nmap is a utility for network exploration or security auditing. It supports ping scanning (determine which hosts are up), many port scanning techniques, version detection (determine service protocols and application versions listening behind ports), and TCP/IP fingerprinting (remote host OS or device identification). Nmap also offers flexible target and port specification, decoy/stealth scanning, sunRPC scanning, and more. Most Unix and Windows platforms are supported in both GUI and commandline modes. Several popular handheld devices are also supported, including the Sharp ",
     "install": "nmap",
-    "size": "4.70 MB"
+    "size": "4.87 MB"
    },
    {
     "binary": "nmap-common",
@@ -337,7 +337,7 @@
     "binary": "zenmap",
     "desc": "The Network Mapper Front End Zenmap is an Nmap frontend. It is meant to be useful for advanced users and to make Nmap easy to use by beginners. It was originally derived from Umit, an Nmap GUI created as part of the Google Summer of Code. Graphical Nmap frontend and results viewer",
     "install": "zenmap",
-    "size": "1.76 MB"
+    "size": "1.83 MB"
    }
   ],
   "attack_category": "Discovery"
@@ -571,7 +571,7 @@
     "binary": "swaks",
     "desc": "SMTP command-line test tool swaks (Swiss Army Knife SMTP) is a command-line tool written in Perl for testing SMTP setups; it supports STARTTLS and SMTP AUTH (PLAIN, LOGIN, CRAM-MD5, SPA, and DIGEST-MD5). swaks allows one to stop the SMTP dialog at any stage, e.g to check RCPT TO: without actually sending a mail. If you are spending too much time iterating “telnet foo.example 25” swaks is for you.",
     "install": "swaks",
-    "size": "312 KB"
+    "size": "313 KB"
    }
   ],
   "attack_category": "Discovery"
@@ -737,19 +737,19 @@
     "binary": "ncat",
     "desc": "NMAP netcat reimplementation ncat is a reimplementation of Netcat by the NMAP project, providing most of the features present in the original implementations, along with some new features such as IPv6 and SSL support. Port scanning support has been removed. Concatenate and redirect sockets",
     "install": "ncat",
-    "size": "807 KB"
+    "size": "821 KB"
    },
    {
     "binary": "ndiff",
     "desc": "The Network Mapper - result compare utility Ndiff is a tool to aid in the comparison of Nmap scans. It takes two Nmap XML output files and prints the differences between them them: hosts coming up and down, ports becoming open or closed, and things like that. It can produce output in human-readable text or machine-readable XML formats.",
     "install": "ndiff",
-    "size": "432 KB"
+    "size": "433 KB"
    },
    {
     "binary": "nmap",
     "desc": "The Network Mapper Nmap is a utility for network exploration or security auditing. It supports ping scanning (determine which hosts are up), many port scanning techniques, version detection (determine service protocols and application versions listening behind ports), and TCP/IP fingerprinting (remote host OS or device identification). Nmap also offers flexible target and port specification, decoy/stealth scanning, sunRPC scanning, and more. Most Unix and Windows platforms are supported in both GUI and commandline modes. Several popular handheld devices are also supported, including the Sharp ",
     "install": "nmap",
-    "size": "4.70 MB"
+    "size": "4.87 MB"
    },
    {
     "binary": "nmap-common",
@@ -761,7 +761,7 @@
     "binary": "zenmap",
     "desc": "The Network Mapper Front End Zenmap is an Nmap frontend. It is meant to be useful for advanced users and to make Nmap easy to use by beginners. It was originally derived from Umit, an Nmap GUI created as part of the Google Summer of Code. Graphical Nmap frontend and results viewer",
     "install": "zenmap",
-    "size": "1.76 MB"
+    "size": "1.83 MB"
    }
   ],
   "attack_category": "Discovery"
